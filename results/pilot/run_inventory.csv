@@ -1,0 +1,3 @@
+run_dir,archived,status,violations,n_failed
+runs/pilot/s9001_b2048_high_A_distributed,False,completed,,0
+runs/pilot/s9001_b512_high_A_distributed,False,completed,,0

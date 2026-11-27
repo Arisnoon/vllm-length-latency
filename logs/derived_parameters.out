@@ -1,0 +1,80 @@
+{
+  "capacity_tok_per_s": {
+    "512": 12270.155165087921,
+    "2048": 13719.186669574174
+  },
+  "common_capacity_C": 12270.155165087921,
+  "slower_budget": "512",
+  "mean_tokens": {
+    "probe": 4651.0,
+    "bg_short": 4257.969696969697,
+    "bg_long": 16046.306451612903,
+    "bg_mix": 7205.053885630499
+  },
+  "probe_period_s": 3.0,
+  "probe_only_utilisation": 0.12634993710140457,
+  "recovery_window_s": 12.0,
+  "loads": {
+    "low": {
+      "target_utilisation": 0.35,
+      "bg_period_s": 2.65,
+      "n_bg_slots": 90,
+      "n_long": 22,
+      "realised_exposure_tok_per_s": 4269.221592061824,
+      "realised_utilisation": 0.34793542010038897,
+      "burst_tok_per_s_in_B": 7605.543315074052,
+      "burst_utilisation_in_B": 0.6198408424951287,
+      "burst_duration_s_in_B": 58.3
+    },
+    "high": {
+      "target_utilisation": 0.7,
+      "bg_period_s": 1.0,
+      "n_bg_slots": 240,
+      "n_long": 60,
+      "realised_exposure_tok_per_s": 8755.387218963833,
+      "realised_utilisation": 0.7135514670487133,
+      "burst_tok_per_s_in_B": 17596.639784946237,
+      "burst_utilisation_in_B": 1.4341008363947734,
+      "burst_duration_s_in_B": 60.0
+    },
+    "high_fallback_0.60": {
+      "target_utilisation": 0.6,
+      "bg_period_s": 1.25,
+      "n_bg_slots": 192,
+      "n_long": 48,
+      "realised_exposure_tok_per_s": 7314.376441837732,
+      "realised_utilisation": 0.5961111610592515,
+      "burst_tok_per_s_in_B": 14387.378494623657,
+      "burst_utilisation_in_B": 1.1725506565360997,
+      "burst_duration_s_in_B": 60.0
+    },
+    "high_fallback_0.50": {
+      "target_utilisation": 0.5,
+      "bg_period_s": 1.55,
+      "n_bg_slots": 154,
+      "n_long": 38,
+      "realised_exposure_tok_per_s": 6198.75519503043,
+      "realised_utilisation": 0.5051896338416038,
+      "burst_tok_per_s_in_B": 11902.789108567466,
+      "burst_utilisation_in_B": 0.9700601947100297,
+      "burst_duration_s_in_B": 58.9
+    }
+  },
+  "deadline_s": 6.0,
+  "solo_long_e2e_p95_slower_budget": 1.6850082534007016,
+  "finish_length_frac": {
+    "512": 0.047619047619047616,
+    "2048": 0.047619047619047616
+  },
+  "output_cap_rule": "use 64",
+  "quality_rule_f1": {
+    "512": {
+      "short": 0.5322510822510822,
+      "long": 0.5761111111111111
+    },
+    "2048": {
+      "short": 0.5112947658402203,
+      "long": 0.5761111111111111
+    }
+  }
+}

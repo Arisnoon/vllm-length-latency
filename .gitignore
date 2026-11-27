@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+models/
+data/raw/longbench_hf/data.zip
+*.part
+data/raw/longbench_extracted/
+.cache/
+logs/*.job.sh
+
+# noisy local logs (download progress, package install); pipeline.log and *.out are kept
+logs/uv_add.log
+logs/fetch_*.log
+logs/*.exit
+# editor / OS leftovers
+reports/~$*
+.DS_Store

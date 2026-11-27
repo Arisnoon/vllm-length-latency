@@ -1,0 +1,230 @@
+{
+  "cpu": {
+    "cores_per_socket": "8",
+    "logical_cpus": "16",
+    "model": "AMD Ryzen 7 5700G with Radeon Graphics",
+    "threads_per_core": "2"
+  },
+  "dataset_sources": {
+    "extracted": {
+      "hotpotqa_e.jsonl": {
+        "bytes": 12452228,
+        "sha256": "26a90a291cca5b2515bf466c6c3d1f57d8a4e67b0cf5aa39e1834913a15e6309",
+        "zip_member": "data/hotpotqa_e.jsonl"
+      },
+      "qasper_e.jsonl": {
+        "bytes": 6899114,
+        "sha256": "97d95c01221a17a2ce51f9180d65a671bf2998504a2ff0cccffe97e9b08444d8",
+        "zip_member": "data/qasper_e.jsonl"
+      }
+    },
+    "fetched_at_unix": 1795759042.226019,
+    "github": {
+      "files": {
+        "LICENSE": {
+          "bytes": 1075,
+          "sha256": "bf7f05f274d65931bdf14f060b6855f1c359b8424eb74fd3091d25de89d700c3",
+          "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LICENSE"
+        },
+        "LongBench/LICENSE": {
+          "bytes": 1075,
+          "sha256": "bf7f05f274d65931bdf14f060b6855f1c359b8424eb74fd3091d25de89d700c3",
+          "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LongBench/LICENSE"
+        },
+        "LongBench/config/dataset2maxlen.json": {
+          "bytes": 459,
+          "sha256": "72966b3c0933e214591637fb085798c5e687ebff4ddaab5d99bbc31120532022",
+          "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LongBench/config/dataset2maxlen.json"
+        },
+        "LongBench/config/dataset2prompt.json": {
+          "bytes": 5437,
+          "sha256": "56d22ad4f382169c2b8a11ff4c982a4a1bea096c8152b0f0b85b64686b157c30",
+          "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LongBench/config/dataset2prompt.json"
+        },
+        "LongBench/eval.py": {
+          "bytes": 3776,
+          "sha256": "1a3acfc25d9b053e9bb75c479f7e385d0cb9989f0f7115346b7d632655967721",
+          "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LongBench/eval.py"
+        },
+        "LongBench/metrics.py": {
+          "bytes": 5190,
+          "sha256": "e22e2a2662e0f7e683137fa3541f64edb6a801e9138d16d2f3459a6ab9941323",
+          "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LongBench/metrics.py"
+        },
+        "LongBench/pred.py": {
+          "bytes": 8874,
+          "sha256": "fdbb0ab2bb68c822fc35126ac050ec60110396bd14fb6d27bed1969f6361835c",
+          "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LongBench/pred.py"
+        }
+      },
+      "repo": "THUDM/LongBench",
+      "revision": "2e00731f8d0bff23dc4325161044d0ed8af94c1e"
+    },
+    "huggingface": {
+      "files": {
+        "LongBench.py": {
+          "bytes": 3982,
+          "sha256": "be9fad2dba34c4ddf77c83640974160bb95c0bb8759e6274ca01a6b2fe9f3372",
+          "url": "https://huggingface.co/datasets/zai-org/LongBench/resolve/5e628be450b7e67fb7ae6e201bd6d8f7056f7672/LongBench.py"
+        },
+        "README.md": {
+          "bytes": 16038,
+          "sha256": "5c648f2d0f5f1953f9361fdd3dcda23077f103b4028599095a31f03b74fe6458",
+          "url": "https://huggingface.co/datasets/zai-org/LongBench/resolve/5e628be450b7e67fb7ae6e201bd6d8f7056f7672/README.md"
+        },
+        "data.zip": {
+          "bytes": 113932529,
+          "sha256": "cb45b11a4133c6bc1d6a44b0f8e701335ff1e543195db1103472e575857f7f64",
+          "url": "https://huggingface.co/datasets/zai-org/LongBench/resolve/5e628be450b7e67fb7ae6e201bd6d8f7056f7672/data.zip"
+        }
+      },
+      "repo": "zai-org/LongBench",
+      "revision": "5e628be450b7e67fb7ae6e201bd6d8f7056f7672"
+    },
+    "zip_members": [
+      "data/",
+      "data/2wikimqa.jsonl",
+      "data/2wikimqa_e.jsonl",
+      "data/dureader.jsonl",
+      "data/gov_report.jsonl",
+      "data/gov_report_e.jsonl",
+      "data/hotpotqa.jsonl",
+      "data/hotpotqa_e.jsonl",
+      "data/lcc.jsonl",
+      "data/lcc_e.jsonl",
+      "data/lsht.jsonl",
+      "data/multi_news.jsonl",
+      "data/multi_news_e.jsonl",
+      "data/multifieldqa_en.jsonl",
+      "data/multifieldqa_en_e.jsonl",
+      "data/multifieldqa_zh.jsonl",
+      "data/musique.jsonl",
+      "data/narrativeqa.jsonl",
+      "data/passage_count.jsonl",
+      "data/passage_count_e.jsonl",
+      "data/passage_retrieval_en.jsonl",
+      "data/passage_retrieval_en_e.jsonl",
+      "data/passage_retrieval_zh.jsonl",
+      "data/qasper.jsonl",
+      "data/qasper_e.jsonl",
+      "data/qmsum.jsonl",
+      "data/repobench-p.jsonl",
+      "data/repobench-p_e.jsonl",
+      "data/samsum.jsonl",
+      "data/samsum_e.jsonl",
+      "data/trec.jsonl",
+      "data/trec_e.jsonl",
+      "data/triviaqa.jsonl",
+      "data/triviaqa_e.jsonl",
+      "data/vcsum.jsonl"
+    ]
+  },
+  "gpu": {
+    "cuda_version_reported_by_driver": "13.3",
+    "nvidia_smi_query": "NVIDIA GeForce RTX 3080, 12288 MiB, 610.88, 00000000:01:00.0"
+  },
+  "model_snapshot": {
+    "files": {
+      "LICENSE": {
+        "bytes": 11343,
+        "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+        "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/LICENSE"
+      },
+      "README.md": {
+        "bytes": 4917,
+        "sha256": "2e1bcd8bd964728a820be709fa0f7b9dd54817a94fd2254c535df70c5e67fada",
+        "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/README.md"
+      },
+      "config.json": {
+        "bytes": 660,
+        "sha256": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+        "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json"
+      },
+      "generation_config.json": {
+        "bytes": 242,
+        "sha256": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+        "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json"
+      },
+      "merges.txt": {
+        "bytes": 1671839,
+        "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+        "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/merges.txt"
+      },
+      "model.safetensors": {
+        "bytes": 3087467144,
+        "sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+        "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/model.safetensors"
+      },
+      "tokenizer.json": {
+        "bytes": 7031645,
+        "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer.json"
+      },
+      "tokenizer_config.json": {
+        "bytes": 7305,
+        "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+        "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json"
+      },
+      "vocab.json": {
+        "bytes": 2776833,
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+        "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/vocab.json"
+      }
+    },
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+  },
+  "os": {
+    "kernel": "6.18.58.1-microsoft-standard-WSL2",
+    "machine": "x86_64",
+    "pretty_name": "Ubuntu 24.04.1 LTS",
+    "wsl2": true
+  },
+  "packages": {
+    "aiohttp": "3.14.5",
+    "fastapi": "0.136.3",
+    "flashinfer-python": "0.7.3",
+    "matplotlib": "3.11.2",
+    "numpy": "2.3.5",
+    "nvidia-ml-py": "13.615.71",
+    "openai": "3.60.0",
+    "pandas": "3.1.1",
+    "prometheus-client": "0.26.0",
+    "pydantic": "2.14.4",
+    "pytest": "9.2.0",
+    "pyyaml": "6.0.4",
+    "safetensors": "0.8.0",
+    "scipy": "1.18.1",
+    "tokenizers": "0.23.3",
+    "torch": "2.14.0",
+    "transformers": "5.22.2",
+    "triton": "3.8.0",
+    "uvicorn": "0.54.0",
+    "uvloop": "0.23.0",
+    "vllm": "0.34.0",
+    "xformers": null
+  },
+  "python": {
+    "implementation": "CPython",
+    "version": "3.12.3"
+  },
+  "ram": {
+    "mem_total_gib": 7.45,
+    "swap_total_gib": 2.0
+  },
+  "recorded_unix": 1795773572.080433,
+  "recorded_utc": "2026-11-27T09:59:32Z",
+  "torch": {
+    "cuda_available": true,
+    "cuda_build": "13.0",
+    "cudnn": 92400,
+    "device_capability": [
+      8,
+      6
+    ],
+    "device_name": "NVIDIA GeForce RTX 3080",
+    "device_total_memory_gib": 12.0,
+    "version": "2.14.0+cu130"
+  },
+  "uv": "uv 0.13.8 (x86_64-unknown-linux-gnu)"
+}

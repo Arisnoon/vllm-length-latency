@@ -1,0 +1,114 @@
+{
+  "extracted": {
+    "hotpotqa_e.jsonl": {
+      "bytes": 12452228,
+      "sha256": "26a90a291cca5b2515bf466c6c3d1f57d8a4e67b0cf5aa39e1834913a15e6309",
+      "zip_member": "data/hotpotqa_e.jsonl"
+    },
+    "qasper_e.jsonl": {
+      "bytes": 6899114,
+      "sha256": "97d95c01221a17a2ce51f9180d65a671bf2998504a2ff0cccffe97e9b08444d8",
+      "zip_member": "data/qasper_e.jsonl"
+    }
+  },
+  "fetched_at_unix": 1795759042.226019,
+  "github": {
+    "files": {
+      "LICENSE": {
+        "bytes": 1075,
+        "sha256": "bf7f05f274d65931bdf14f060b6855f1c359b8424eb74fd3091d25de89d700c3",
+        "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LICENSE"
+      },
+      "LongBench/LICENSE": {
+        "bytes": 1075,
+        "sha256": "bf7f05f274d65931bdf14f060b6855f1c359b8424eb74fd3091d25de89d700c3",
+        "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LongBench/LICENSE"
+      },
+      "LongBench/config/dataset2maxlen.json": {
+        "bytes": 459,
+        "sha256": "72966b3c0933e214591637fb085798c5e687ebff4ddaab5d99bbc31120532022",
+        "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LongBench/config/dataset2maxlen.json"
+      },
+      "LongBench/config/dataset2prompt.json": {
+        "bytes": 5437,
+        "sha256": "56d22ad4f382169c2b8a11ff4c982a4a1bea096c8152b0f0b85b64686b157c30",
+        "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LongBench/config/dataset2prompt.json"
+      },
+      "LongBench/eval.py": {
+        "bytes": 3776,
+        "sha256": "1a3acfc25d9b053e9bb75c479f7e385d0cb9989f0f7115346b7d632655967721",
+        "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LongBench/eval.py"
+      },
+      "LongBench/metrics.py": {
+        "bytes": 5190,
+        "sha256": "e22e2a2662e0f7e683137fa3541f64edb6a801e9138d16d2f3459a6ab9941323",
+        "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LongBench/metrics.py"
+      },
+      "LongBench/pred.py": {
+        "bytes": 8874,
+        "sha256": "fdbb0ab2bb68c822fc35126ac050ec60110396bd14fb6d27bed1969f6361835c",
+        "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LongBench/pred.py"
+      }
+    },
+    "repo": "THUDM/LongBench",
+    "revision": "2e00731f8d0bff23dc4325161044d0ed8af94c1e"
+  },
+  "huggingface": {
+    "files": {
+      "LongBench.py": {
+        "bytes": 3982,
+        "sha256": "be9fad2dba34c4ddf77c83640974160bb95c0bb8759e6274ca01a6b2fe9f3372",
+        "url": "https://huggingface.co/datasets/zai-org/LongBench/resolve/5e628be450b7e67fb7ae6e201bd6d8f7056f7672/LongBench.py"
+      },
+      "README.md": {
+        "bytes": 16038,
+        "sha256": "5c648f2d0f5f1953f9361fdd3dcda23077f103b4028599095a31f03b74fe6458",
+        "url": "https://huggingface.co/datasets/zai-org/LongBench/resolve/5e628be450b7e67fb7ae6e201bd6d8f7056f7672/README.md"
+      },
+      "data.zip": {
+        "bytes": 113932529,
+        "sha256": "cb45b11a4133c6bc1d6a44b0f8e701335ff1e543195db1103472e575857f7f64",
+        "url": "https://huggingface.co/datasets/zai-org/LongBench/resolve/5e628be450b7e67fb7ae6e201bd6d8f7056f7672/data.zip"
+      }
+    },
+    "repo": "zai-org/LongBench",
+    "revision": "5e628be450b7e67fb7ae6e201bd6d8f7056f7672"
+  },
+  "zip_members": [
+    "data/",
+    "data/2wikimqa.jsonl",
+    "data/2wikimqa_e.jsonl",
+    "data/dureader.jsonl",
+    "data/gov_report.jsonl",
+    "data/gov_report_e.jsonl",
+    "data/hotpotqa.jsonl",
+    "data/hotpotqa_e.jsonl",
+    "data/lcc.jsonl",
+    "data/lcc_e.jsonl",
+    "data/lsht.jsonl",
+    "data/multi_news.jsonl",
+    "data/multi_news_e.jsonl",
+    "data/multifieldqa_en.jsonl",
+    "data/multifieldqa_en_e.jsonl",
+    "data/multifieldqa_zh.jsonl",
+    "data/musique.jsonl",
+    "data/narrativeqa.jsonl",
+    "data/passage_count.jsonl",
+    "data/passage_count_e.jsonl",
+    "data/passage_retrieval_en.jsonl",
+    "data/passage_retrieval_en_e.jsonl",
+    "data/passage_retrieval_zh.jsonl",
+    "data/qasper.jsonl",
+    "data/qasper_e.jsonl",
+    "data/qmsum.jsonl",
+    "data/repobench-p.jsonl",
+    "data/repobench-p_e.jsonl",
+    "data/samsum.jsonl",
+    "data/samsum_e.jsonl",
+    "data/trec.jsonl",
+    "data/trec_e.jsonl",
+    "data/triviaqa.jsonl",
+    "data/triviaqa_e.jsonl",
+    "data/vcsum.jsonl"
+  ]
+}

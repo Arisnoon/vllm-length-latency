@@ -1,0 +1,43 @@
+{
+  "config_hash_at_creation": "1accb32288c0bb6f0f9af25b1c2f894f2ed795c37adbe1387bea47cfb3bb2eab",
+  "counts": {
+    "excluded/between_length_thresholds": 129,
+    "long/calibration/calibration": 20,
+    "long/evaluation/background": 62,
+    "short/calibration/calibration": 22,
+    "short/evaluation/background": 33,
+    "short/evaluation/probe": 34
+  },
+  "created_unix": 1795759235.3346348,
+  "manifest_sha256": "a1504fe0d4314827b8f2820dcd59daa5590a152ba3f611dba5322d9a39bcb088",
+  "median_ratio_long_over_short": 3.2978208232445523,
+  "median_tokens": {
+    "long": 16344.0,
+    "long_eval": 16143.0,
+    "short": 4956.0,
+    "short_eval": 4823.0
+  },
+  "model_local_dir": "models/Qwen--Qwen2.5-1.5B-Instruct@989aa7980e4c",
+  "n_rows": 300,
+  "prompt_template_sha256": "9ec4ae308865bd0c62af20b3dc7b12b31f2b447f55684bd88c1aa40f2f636deb",
+  "selection": {
+    "calibration_fraction": 0.25,
+    "long_min_tokens": 14000,
+    "max_prompt_tokens": 20000,
+    "probe_fraction_of_eval_short": 0.5,
+    "short_max_tokens": 6000,
+    "split_seed": 20261127
+  },
+  "source_file_sha256": "26a90a291cca5b2515bf466c6c3d1f57d8a4e67b0cf5aa39e1834913a15e6309",
+  "task": "hotpotqa_e",
+  "token_range": {
+    "long": [
+      14396,
+      17425
+    ],
+    "short": [
+      272,
+      5980
+    ]
+  }
+}

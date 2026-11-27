@@ -1,0 +1,101 @@
+# Single source of truth for the study. Hash of this file's content = protocol hash.
+# Values marked PILOT are filled in from the pilot BEFORE the main run and then frozen
+# (configs/protocol_frozen.json). Nothing here may change after the main run starts.
+study: vllm-length-latency
+protocol_version: 2
+task: hotpotqa_e
+
+model:
+  hf_id: Qwen/Qwen2.5-1.5B-Instruct
+  revision: 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+  local_dir: models/Qwen--Qwen2.5-1.5B-Instruct@989aa7980e4c
+  served_name: qwen2.5-1.5b-instruct
+  dtype: bfloat16            # checkpoint-native precision; no quantization
+
+server:
+  host: 127.0.0.1
+  port: 8011
+  max_model_len: 20480       # longest dataset prompt is 17,425 tokens; model limit is 32,768
+  max_num_seqs: 64
+  seed: 0
+  cuda_visible_devices: 0
+  # Every scheduling-relevant option is passed explicitly so that the ONLY thing that
+  # differs between the two server configurations is --max-num-batched-tokens.
+  extra_args:
+    - --enable-chunked-prefill           # chunked prefill on
+    - --disable-prefix-caching           # automatic prefix caching off
+    - --gpu-memory-utilization           # startup check only: the Windows desktop already holds ~1 GiB
+    - "0.85"                             #   of the 12 GiB card, so vLLM's default 0.92 cannot be met
+    - --kv-cache-memory-bytes            # KV-cache size pinned (identical for both budgets);
+    - "4294967296"                       #   4 GiB; when set, KV sizing ignores gpu-memory-utilization
+    - --scheduling-policy
+    - fcfs
+    - --long-prefill-token-threshold     # 0 = no per-request prefill cap (vLLM default)
+    - "0"
+    - --prefill-schedule-interval
+    - "1"
+    - --stream-interval                  # stream every token immediately
+    - "1"
+    - --scheduler-reserve-full-isl
+    - --performance-mode
+    - balanced
+    - --optimization-level
+    - "2"
+    - --enable-per-request-metrics       # per-request server timings in API responses
+  env: {}
+
+generation:
+  max_tokens: 64             # official LongBench cap for hotpotqa; confirmed/changed by PILOT rule
+  temperature: 0.0
+  top_p: 1.0
+  seed: 0
+
+selection:                   # fixed from the token histogram alone (data/profile), before any latency result
+  short_max_tokens: 6000     # short group: prompt <= 6,000 tokens  (n=89, median 4,956)
+  long_min_tokens: 14000     # long group : prompt >= 14,000 tokens (n=82, median 16,344) -> median ratio 3.30
+  max_prompt_tokens: 20000   # context budget (max_model_len 20,480 minus room for the output cap)
+  split_seed: 20261127
+  calibration_fraction: 0.25
+  probe_fraction_of_eval_short: 0.5
+
+workload:
+  budgets: [512, 2048]
+  seeds: [101, 202, 303]
+  pilot_seeds: [9001]
+  pilot_durations: {baseline_s: 40, exposure_s: 80, recovery_s: 40}   # shortened stability check only
+  execution_order_seed: 777
+  baseline_s: 60
+  exposure_s: 240
+  recovery_s: 120
+  probe_period_s: 3.0
+  long_fraction: 0.25
+  jitter: 0.5
+  loads:
+    low: {bg_period_s: 2.65}
+    high: {bg_period_s: 1.0}
+
+client:
+  busy_poll: true            # v2: event loop never sleeps during a replay (dispatch-lag fix, protocol.md D2)
+
+warmup:
+  session_short_n: 6
+  session_long_n: 3
+  run_short_n: 5
+
+limits:
+  request_timeout_s: 120
+  dispatch_lag_max_s: 0.050
+  dispatch_lag_p99_s: 0.010
+  telemetry_interval_s: 0.5
+  inter_run_pause_s: 5
+
+analysis:
+  deadline_s: 6.0
+  recovery:
+    baseline_skip_s: 10
+    window_s: 12.0
+    min_probes: 3
+    consecutive: 3
+    tolerance: 1.10          # PILOT rule; on the length-adjusted signal (primary)
+    tolerance_raw: 1.15      # PILOT rule; on raw TTFT (sensitivity analysis)
+    horizon_s: 120

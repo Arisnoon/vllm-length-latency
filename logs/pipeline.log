@@ -1,0 +1,366 @@
+=== 2026-11-27 14:49:03 start: scripts/wait_then_pipeline.sh
+[2026-11-27 14:49:03] waiting for the model download (logs/fetch_model.exit) ...
+[2026-11-27 16:45:15] model ready; starting pipeline
+[2026-11-27 16:45:15] calibration (includes smoke checks)
+16:46:26 budget 512: ready after 70s, {'mem_used_mib': 9122.0, 'mem_total_mib': 12288.0, 'temp_c': 55.0, 'util_pct': 1.0}
+16:46:36 tokenizer alignment: 300 prompts, 0 mismatches
+16:47:23 budget 512: sequential pass over 42 calibration ids in 37s
+16:47:49 budget 512: mix burst 0: 12301 tok/s, drain 19.7s, peak running 2.0
+16:48:15 budget 512: mix burst 1: 12240 tok/s, drain 19.8s, peak running 3.0
+16:48:50 budget 512: done
+16:49:52 budget 2048: ready after 57s, {'mem_used_mib': 9122.0, 'mem_total_mib': 12288.0, 'temp_c': 57.0, 'util_pct': 1.0}
+16:50:33 budget 2048: sequential pass over 42 calibration ids in 34s
+16:50:57 budget 2048: mix burst 0: 13758 tok/s, drain 17.7s, peak running 5.0
+16:51:21 budget 2048: mix burst 1: 13680 tok/s, drain 17.8s, peak running 4.0
+16:51:54 budget 2048: done
+[2026-11-27 16:52:02] deriving workload parameters from the protocol rules
+{
+  "high_level": 0,
+  "high_target_utilisation": 0.7,
+  "applied_derived": {
+    "  probe_period_s: ": [
+      "2.0",
+      "3.0"
+    ],
+    "    low: \\{bg_period_s: ": [
+      "2.0",
+      "2.65"
+    ],
+    "    high: \\{bg_period_s: ": [
+      "1.0",
+      "1.0"
+    ],
+    "    window_s: ": [
+      "10",
+      "12.0"
+    ],
+    "  deadline_s: ": [
+      "5.0",
+      "6.0"
+    ],
+    "  max_tokens: ": [
+      "32",
+      "64"
+    ]
+  }
+}
+seed=9001 load=low: 83 req (53 probes, 8 long + 22 short bg), 478634 input tokens, unique ids=30, max 10s-window tokens A/B/C=52411/96265/61706
+seed=9001 load=high: 133 req (53 probes, 20 long + 60 short bg), 857265 input tokens, unique ids=42, max 10s-window tokens A/B/C=106236/177218/114405
+invariants OK for 2 blocks -> traces/pilot
+[2026-11-27 16:52:02] stability check (arm A, high load, both budgets), attempt 1
+16:52:03 === session sess_s9001_b512.0: starting vLLM (max_num_batched_tokens=512)
+16:52:42 server ready after 39s
+16:52:48 session warm-up: 9 requests in 6.8s
+16:52:48 run   0 s9001_b512_high_A_distributed ...
+16:55:40     -> completed in 172s, failed=0, lag max=4.8ms p99=4.3ms, drained@159s 
+16:55:47 === session sess_s9001_b512.0: server stopped
+16:55:47 === session sess_s9001_b2048.0: starting vLLM (max_num_batched_tokens=2048)
+16:56:24 server ready after 37s
+16:56:30 session warm-up: 9 requests in 6.2s
+16:56:30 run  10 s9001_b2048_high_A_distributed ...
+16:59:22     -> completed in 172s, failed=0, lag max=4.6ms p99=4.3ms, drained@159s 
+16:59:29 === session sess_s9001_b2048.0: server stopped
+16:59:29 done. remaining=0 protocol_violations=[]
+archived  status   
+False     completed    2
+dtype: int64
+2 completed runs summarised
+realised invariants ok: False | blocks with equal OUTPUT tokens: 0 / 2
+wrote results/pilot
+{'n_runs': 2, 'n_matched_blocks': 0, 'invariants_ok': False}
+{
+  "high_level": 0,
+  "high_target_utilisation": 0.7,
+  "applied_derived": {
+    "  probe_period_s: ": [
+      "2.0",
+      "3.0"
+    ],
+    "    low: \\{bg_period_s: ": [
+      "2.0",
+      "2.65"
+    ],
+    "    high: \\{bg_period_s: ": [
+      "1.0",
+      "1.0"
+    ],
+    "    window_s: ": [
+      "10",
+      "12.0"
+    ],
+    "  deadline_s: ": [
+      "5.0",
+      "6.0"
+    ],
+    "  max_tokens: ": [
+      "32",
+      "64"
+    ]
+  },
+  "stability_history": [
+    {
+      "high_level": 0,
+      "runs": [
+        {
+          "run_id": "s9001_b2048_high_A_distributed",
+          "stable": true,
+          "n_failed": 0,
+          "waiting_at_exposure_end": 0.0,
+          "drift_ratio": 0.9790046228248378,
+          "p95_first_third": 1.645328003000031,
+          "p95_last_third": 1.610783721000189
+        },
+        {
+          "run_id": "s9001_b512_high_A_distributed",
+          "stable": true,
+          "n_failed": 0,
+          "waiting_at_exposure_end": 0.0,
+          "drift_ratio": 0.9923003143405765,
+          "p95_first_third": 1.9038016160011462,
+          "p95_last_third": 1.889142942000035
+        }
+      ]
+    }
+  ],
+  "applied_check": {
+    "    tolerance: ": [
+      "1.10",
+      "1.10"
+    ],
+    "    tolerance_raw: ": [
+      "1.10",
+      "1.15"
+    ],
+    "protocol_version: ": [
+      "0-draft",
+      "1"
+    ]
+  },
+  "stable": true
+}
+seed=101 load=low: 230 req (140 probes, 22 long + 68 short bg), 1292266 input tokens, unique ids=89, max 10s-window tokens A/B/C=52470/83755/68795
+seed=101 load=high: 380 req (140 probes, 60 long + 180 short bg), 2383338 input tokens, unique ids=127, max 10s-window tokens A/B/C=100918/183827/113998
+seed=202 load=low: 230 req (140 probes, 22 long + 68 short bg), 1296582 input tokens, unique ids=89, max 10s-window tokens A/B/C=52476/83068/68081
+seed=202 load=high: 380 req (140 probes, 60 long + 180 short bg), 2377920 input tokens, unique ids=127, max 10s-window tokens A/B/C=100912/178674/113222
+seed=303 load=low: 230 req (140 probes, 22 long + 68 short bg), 1293515 input tokens, unique ids=89, max 10s-window tokens A/B/C=63077/101385/73070
+seed=303 load=high: 380 req (140 probes, 60 long + 180 short bg), 2379399 input tokens, unique ids=127, max 10s-window tokens A/B/C=98478/181385/116210
+invariants OK for 6 blocks -> traces/main
+frozen protocol 1 hash=ea6d9ac230f015a21f35b38bd6d5ccdf64aac1a29a6590a3a4f37b4e7191aea8 runs=36
+[2026-11-27 16:59:34] protocol frozen
+[2026-11-27 16:59:34] main matrix
+16:59:34 === session sess_s101_b512.0: starting vLLM (max_num_batched_tokens=512)
+17:00:06 server ready after 32s
+17:00:13 session warm-up: 9 requests in 6.7s
+17:00:13 run   0 s101_b512_high_A_distributed ...
+17:07:24     -> completed in 432s, failed=0, lag max=8.5ms p99=5.8ms, drained@419s 
+17:07:29 run   1 s101_b512_high_C_shuffled ...
+17:14:41     -> completed in 432s, failed=0, lag max=5.3ms p99=4.2ms, drained@419s 
+17:14:46 run   2 s101_b512_high_B_clustered ...
+17:21:58     -> completed in 432s, failed=0, lag max=5.1ms p99=4.1ms, drained@419s 
+17:22:03 run   3 s101_b512_low_B_clustered ...
+17:29:14     -> protocol_violation in 432s, failed=0, lag max=20.2ms p99=12.9ms, drained@419s ['dispatch_lag p99 0.0129s > 0.01']
+17:29:19 run   4 s101_b512_low_A_distributed ...
+17:31:27 interrupted; stopping server
+17:31:32 === session sess_s101_b512.0: server stopped
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "<REPO>/src/lenlat/client.py", line 171, in replay
+    await asyncio.sleep(max(0.0, t0 + last_sched - time.monotonic()) + 0.05)
+  File "/usr/lib/python3.12/asyncio/tasks.py", line 665, in sleep
+    return await future
+           ^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<REPO>/scripts/07_run.py", line 212, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<REPO>/scripts/07_run.py", line 187, in main
+    st = execute_run(cfg=cfg, base_url=server.base_url, trace=trace, store=store,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/src/lenlat/runner.py", line 142, in execute_run
+    records, timing = asyncio.run(cl.replay(
+                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+=== 2026-11-27 17:31:32 exit 130
+=== 2026-11-27 17:40:36 start: scripts/run_pipeline.sh
+[2026-11-27 17:40:36] main matrix
+17:40:36 === session sess_s101_b512.0: starting vLLM (max_num_batched_tokens=512)
+17:41:12 server ready after 36s
+17:41:19 session warm-up: 9 requests in 6.9s
+17:41:19 run   0 s101_b512_high_A_distributed ...
+17:48:30     -> completed in 432s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+17:48:35 run   1 s101_b512_high_C_shuffled ...
+17:55:47     -> completed in 432s, failed=0, lag max=0.2ms p99=0.1ms, drained@419s 
+17:55:52 run   2 s101_b512_high_B_clustered ...
+18:03:04     -> completed in 432s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+18:03:09 run   3 s101_b512_low_B_clustered ...
+18:10:21     -> completed in 432s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+18:10:26 run   4 s101_b512_low_A_distributed ...
+18:17:37     -> completed in 432s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+18:17:42 run   5 s101_b512_low_C_shuffled ...
+18:24:54     -> completed in 432s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+18:25:01 === session sess_s101_b512.0: server stopped
+18:25:01 === session sess_s101_b2048.0: starting vLLM (max_num_batched_tokens=2048)
+18:25:36 server ready after 35s
+18:25:43 session warm-up: 9 requests in 6.1s
+18:25:43 run   6 s101_b2048_low_C_shuffled ...
+18:32:55     -> completed in 432s, failed=0, lag max=0.2ms p99=0.1ms, drained@419s 
+18:33:00 run   7 s101_b2048_low_B_clustered ...
+18:40:11     -> completed in 432s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+18:40:16 run   8 s101_b2048_low_A_distributed ...
+18:47:28     -> completed in 432s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+18:47:33 run   9 s101_b2048_high_C_shuffled ...
+18:54:41     -> completed in 432s, failed=0, lag max=33.9ms p99=0.1ms, drained@419s 
+18:54:46 run  10 s101_b2048_high_A_distributed ...
+19:01:58     -> completed in 432s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+19:02:03 run  11 s101_b2048_high_B_clustered ...
+19:09:14     -> completed in 431s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+19:09:22 === session sess_s101_b2048.0: server stopped
+19:09:22 === session sess_s202_b2048.0: starting vLLM (max_num_batched_tokens=2048)
+19:10:00 server ready after 37s
+19:10:06 session warm-up: 9 requests in 6.1s
+19:10:06 run  12 s202_b2048_high_A_distributed ...
+19:17:17     -> completed in 432s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+19:17:22 run  13 s202_b2048_high_B_clustered ...
+19:24:28     -> completed in 432s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+19:24:33 run  14 s202_b2048_high_C_shuffled ...
+19:31:38     -> completed in 432s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+19:31:43 run  15 s202_b2048_low_B_clustered ...
+19:38:47     -> completed in 432s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+19:38:52 run  16 s202_b2048_low_C_shuffled ...
+19:45:57     -> completed in 432s, failed=0, lag max=0.2ms p99=0.1ms, drained@419s 
+19:46:02 run  17 s202_b2048_low_A_distributed ...
+19:53:06     -> completed in 432s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+19:53:13 === session sess_s202_b2048.0: server stopped
+19:53:13 === session sess_s202_b512.0: starting vLLM (max_num_batched_tokens=512)
+19:53:56 server ready after 43s
+19:54:02 session warm-up: 9 requests in 6.9s
+19:54:02 run  18 s202_b512_low_C_shuffled ...
+20:01:06     -> completed in 432s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+20:01:11 run  19 s202_b512_low_B_clustered ...
+20:08:15     -> completed in 432s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+20:08:19 run  20 s202_b512_low_A_distributed ...
+20:15:23     -> completed in 432s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+20:15:28 run  21 s202_b512_high_A_distributed ...
+20:22:31     -> completed in 432s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+20:22:36 run  22 s202_b512_high_C_shuffled ...
+20:29:39     -> completed in 432s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+20:29:44 run  23 s202_b512_high_B_clustered ...
+20:36:47     -> completed in 432s, failed=0, lag max=0.1ms p99=0.1ms, drained@419s 
+20:36:55 === session sess_s202_b512.0: server stopped
+20:36:55 === session sess_s303_b512.0: starting vLLM (max_num_batched_tokens=512)
+20:37:33 server ready after 38s
+20:37:40 session warm-up: 9 requests in 6.9s
+20:37:40 run  24 s303_b512_high_B_clustered ...
+20:44:44     -> completed in 433s, failed=0, lag max=0.1ms p99=0.1ms, drained@420s 
+20:44:49 run  25 s303_b512_high_C_shuffled ...
+20:51:53     -> completed in 433s, failed=0, lag max=0.1ms p99=0.1ms, drained@420s 
+20:51:58 run  26 s303_b512_high_A_distributed ...
+20:59:01     -> completed in 433s, failed=0, lag max=0.1ms p99=0.1ms, drained@420s 
+20:59:06 run  27 s303_b512_low_B_clustered ...
+21:06:10     -> completed in 433s, failed=0, lag max=0.1ms p99=0.1ms, drained@420s 
+21:06:15 run  28 s303_b512_low_A_distributed ...
+21:13:18     -> completed in 433s, failed=0, lag max=0.1ms p99=0.1ms, drained@420s 
+21:13:23 run  29 s303_b512_low_C_shuffled ...
+21:20:26     -> completed in 433s, failed=0, lag max=0.1ms p99=0.1ms, drained@420s 
+21:20:33 === session sess_s303_b512.0: server stopped
+21:20:33 === session sess_s303_b2048.0: starting vLLM (max_num_batched_tokens=2048)
+21:21:17 server ready after 43s
+21:21:23 session warm-up: 9 requests in 6.4s
+21:21:23 run  30 s303_b2048_low_A_distributed ...
+21:28:26     -> completed in 433s, failed=0, lag max=0.1ms p99=0.1ms, drained@420s 
+21:28:31 run  31 s303_b2048_low_B_clustered ...
+21:35:34     -> completed in 433s, failed=0, lag max=0.1ms p99=0.1ms, drained@420s 
+21:35:39 run  32 s303_b2048_low_C_shuffled ...
+21:42:42     -> completed in 433s, failed=0, lag max=0.1ms p99=0.1ms, drained@420s 
+21:42:47 run  33 s303_b2048_high_C_shuffled ...
+21:49:50     -> completed in 433s, failed=0, lag max=0.1ms p99=0.1ms, drained@420s 
+21:49:55 run  34 s303_b2048_high_A_distributed ...
+21:56:58     -> completed in 433s, failed=0, lag max=0.1ms p99=0.1ms, drained@420s 
+21:57:03 run  35 s303_b2048_high_B_clustered ...
+22:04:07     -> completed in 433s, failed=0, lag max=0.2ms p99=0.1ms, drained@420s 
+22:04:14 === session sess_s303_b2048.0: server stopped
+22:04:14 done. remaining=0 protocol_violations=[]
+[2026-11-27 22:04:15] tables and figures
+archived  status            
+False     completed             36
+True      completed              3
+          protocol_violation     1
+          started                1
+dtype: int64
+36 completed runs summarised
+realised invariants ok: True | blocks with equal OUTPUT tokens: 2 / 12
+wrote results/main
+{'n_runs': 36, 'n_matched_blocks': 12, 'invariants_ok': True}
+wrote figures/fig1_length_histogram.png
+wrote figures/fig1_length_histogram.svg
+wrote figures/fig1_length_histogram.pdf
+wrote figures/fig2_timeline_high_b512.png
+wrote figures/fig2_timeline_high_b512.svg
+wrote figures/fig2_timeline_high_b512.pdf
+wrote figures/fig2_timeline_high_b2048.png
+wrote figures/fig2_timeline_high_b2048.svg
+wrote figures/fig2_timeline_high_b2048.pdf
+wrote figures/timelines/timeline_s101_high_b512.png
+wrote figures/timelines/timeline_s101_high_b512.svg
+wrote figures/timelines/timeline_s101_high_b512.pdf
+wrote figures/timelines/timeline_s202_high_b512.png
+wrote figures/timelines/timeline_s202_high_b512.svg
+wrote figures/timelines/timeline_s202_high_b512.pdf
+wrote figures/timelines/timeline_s303_high_b512.png
+wrote figures/timelines/timeline_s303_high_b512.svg
+wrote figures/timelines/timeline_s303_high_b512.pdf
+wrote figures/timelines/timeline_s101_low_b512.png
+wrote figures/timelines/timeline_s101_low_b512.svg
+wrote figures/timelines/timeline_s101_low_b512.pdf
+wrote figures/timelines/timeline_s202_low_b512.png
+wrote figures/timelines/timeline_s202_low_b512.svg
+wrote figures/timelines/timeline_s202_low_b512.pdf
+wrote figures/timelines/timeline_s303_low_b512.png
+wrote figures/timelines/timeline_s303_low_b512.svg
+wrote figures/timelines/timeline_s303_low_b512.pdf
+wrote figures/timelines/timeline_s101_high_b2048.png
+wrote figures/timelines/timeline_s101_high_b2048.svg
+wrote figures/timelines/timeline_s101_high_b2048.pdf
+wrote figures/timelines/timeline_s202_high_b2048.png
+wrote figures/timelines/timeline_s202_high_b2048.svg
+wrote figures/timelines/timeline_s202_high_b2048.pdf
+wrote figures/timelines/timeline_s303_high_b2048.png
+wrote figures/timelines/timeline_s303_high_b2048.svg
+wrote figures/timelines/timeline_s303_high_b2048.pdf
+wrote figures/timelines/timeline_s101_low_b2048.png
+wrote figures/timelines/timeline_s101_low_b2048.svg
+wrote figures/timelines/timeline_s101_low_b2048.pdf
+wrote figures/timelines/timeline_s202_low_b2048.png
+wrote figures/timelines/timeline_s202_low_b2048.svg
+wrote figures/timelines/timeline_s202_low_b2048.pdf
+wrote figures/timelines/timeline_s303_low_b2048.png
+wrote figures/timelines/timeline_s303_low_b2048.svg
+wrote figures/timelines/timeline_s303_low_b2048.pdf
+wrote figures/fig3_p95_ttft.png
+wrote figures/fig3_p95_ttft.svg
+wrote figures/fig3_p95_ttft.pdf
+wrote figures/fig4_recovery.png
+wrote figures/fig4_recovery.svg
+wrote figures/fig4_recovery.pdf
+wrote figures/fig5_quality_deadline.png
+wrote figures/fig5_quality_deadline.svg
+wrote figures/fig5_quality_deadline.pdf
+wrote figures/fig6_probe_ttft_decomposition.png
+wrote figures/fig6_probe_ttft_decomposition.svg
+wrote figures/fig6_probe_ttft_decomposition.pdf
+[2026-11-27 22:05:48] pipeline finished
+=== 2026-11-27 22:05:48 exit 0

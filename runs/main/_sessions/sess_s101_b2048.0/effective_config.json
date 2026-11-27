@@ -1,0 +1,32 @@
+{
+  "attention_backend": "FLASH_ATTN",
+  "compile_ranges_endpoints": "[2048]",
+  "engine_dtype": "bfloat16",
+  "engine_enable_chunked_prefill": "True",
+  "engine_enable_prefix_caching": "False",
+  "engine_max_seq_len": "20480",
+  "engine_seed": "0",
+  "flashinfer_disabled": "FlashInfer kernels are disabled",
+  "graph_capture_gib": "0.17",
+  "initial_free_gpu_gib": "10.77",
+  "kv_cache_reserved_gib": "4.0",
+  "kv_cache_tokens": "149,760",
+  "kv_memory_profiling_skipped": "skipped memory profiling",
+  "max_concurrency": [
+    "20,480",
+    "7.31"
+  ],
+  "model_loading_gib": "2.98",
+  "non_default_args": "{'model_tag': 'models/Qwen--Qwen2.5-1.5B-Instruct@989aa7980e4c', 'enable_per_request_metrics': True, 'host': '127.0.0.1', 'port': 8011, 'model': 'models/Qwen--Qwen2.5-1.5B-Instruct@989aa7980e4c', 'dtype': 'bfloat16', 'max_model_len': 20480, 'served_model_name': ['qwen2.5-1.5b-instruct'], 'generation_config': 'vllm', 'gpu_memory_utilization': 0.85, 'kv_cache_memory_bytes': 4294967296, 'enable_prefix_caching': False, 'max_num_batched_tokens': 2048, 'max_num_seqs': 64, 'enable_chunked_prefill': True, 'optimization_level': '2'}",
+  "pinned_host_memory_unavailable": "Pinned host memory is not available",
+  "raw_dtype": "bfloat16",
+  "raw_enable_chunked_prefill": "True",
+  "raw_enable_prefix_caching": "False",
+  "raw_gpu_memory_utilization": "0.85",
+  "raw_kv_cache_memory_bytes": "4294967296",
+  "raw_max_model_len": "20480",
+  "raw_max_num_batched_tokens": "2048",
+  "raw_max_num_seqs": "64",
+  "speculative_config": "None",
+  "vllm_version": "0.34.0"
+}

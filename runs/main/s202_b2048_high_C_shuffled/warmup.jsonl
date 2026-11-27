@@ -1,0 +1,5 @@
+{"completion_tokens": 4, "dataset_id": "0d54623736a9c423848fc0b278c2069aeb58de2882f7503e", "elapsed_s": 0.5634300950005127, "finish_reason": "stop", "prompt_tokens": 3984}
+{"completion_tokens": 5, "dataset_id": "1b881ee64e93f1e61f1df0334ac08bd45b493401f2354e0f", "elapsed_s": 0.22016003400131012, "finish_reason": "stop", "prompt_tokens": 3264}
+{"completion_tokens": 2, "dataset_id": "36e5ab0a4991476aeab80eb9b897f09f27717796bc6aa908", "elapsed_s": 0.20282714099812438, "finish_reason": "stop", "prompt_tokens": 3299}
+{"completion_tokens": 4, "dataset_id": "4d11069ad20503043d9ea9325e22a7453cd0ae5e13010e41", "elapsed_s": 0.3894023569991987, "finish_reason": "stop", "prompt_tokens": 5920}
+{"completion_tokens": 3, "dataset_id": "52d590122036aad981cb7bfde8070e43dac3402b18ebe504", "elapsed_s": 0.3516355920000933, "finish_reason": "stop", "prompt_tokens": 5383}

@@ -1,0 +1,646 @@
+% references.bib -- vllm-length-latency
+% Every entry was checked against a page fetched on 2026-11-27. The page used is in the
+% `url` field (or named in `note`). See the "Verification log" in related_work.md.
+% Conventions:
+%   - `doi` is present only when the DOI was seen on the fetched record.
+%   - arXiv-only items are @misc; no venue is claimed for them.
+%   - GitHub issues/PRs use the GitHub login as author (no real names were looked up).
+
+% ---------------------------------------------------------------------------
+% 1. Serving systems: continuous batching, chunked prefill, disaggregation
+% ---------------------------------------------------------------------------
+
+@inproceedings{agrawal2024sarathi,
+  author    = {Amey Agrawal and Nitin Kedia and Ashish Panwar and Jayashree Mohan and Nipun Kwatra and Bhargav Gulavani and Alexey Tumanov and Ramachandran Ramjee},
+  title     = {Taming {Throughput-Latency} Tradeoff in {LLM} Inference with {Sarathi-Serve}},
+  booktitle = {18th USENIX Symposium on Operating Systems Design and Implementation (OSDI 24)},
+  year      = {2024},
+  month     = jul,
+  isbn      = {978-1-939133-40-3},
+  address   = {Santa Clara, CA},
+  pages     = {117--134},
+  publisher = {USENIX Association},
+  url       = {https://www.usenix.org/conference/osdi24/presentation/agrawal},
+  note      = {Full text read from arXiv:2403.02310 (HTML, v3)}
+}
+
+@misc{agrawal2023sarathi,
+  author        = {Amey Agrawal and Ashish Panwar and Jayashree Mohan and Nipun Kwatra and Bhargav S. Gulavani and Ramachandran Ramjee},
+  title         = {{SARATHI}: Efficient {LLM} Inference by Piggybacking Decodes with Chunked Prefills},
+  year          = {2023},
+  eprint        = {2308.16369},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2308.16369},
+  note          = {Linked from the vLLM chunked-prefill documentation}
+}
+
+@misc{holmes2024deepspeed,
+  author        = {Connor Holmes and Masahiro Tanaka and Michael Wyatt and Ammar Ahmad Awan and Jeff Rasley and Samyam Rajbhandari and Reza Yazdani Aminabadi and Heyang Qin and Arash Bakhtiari and Lev Kurilenko and Yuxiong He},
+  title         = {{DeepSpeed-FastGen}: High-throughput Text Generation for {LLMs} via {MII} and {DeepSpeed-Inference}},
+  year          = {2024},
+  eprint        = {2401.08671},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.PF},
+  url           = {https://arxiv.org/abs/2401.08671},
+  note          = {Linked from the vLLM chunked-prefill documentation}
+}
+
+@inproceedings{yu2022orca,
+  author    = {Gyeong-In Yu and Joo Seong Jeong and Geon-Woo Kim and Soojeong Kim and Byung-Gon Chun},
+  title     = {Orca: A Distributed Serving System for {Transformer-Based} Generative Models},
+  booktitle = {16th USENIX Symposium on Operating Systems Design and Implementation (OSDI 22)},
+  year      = {2022},
+  month     = jul,
+  isbn      = {978-1-939133-28-1},
+  address   = {Carlsbad, CA},
+  pages     = {521--538},
+  publisher = {USENIX Association},
+  url       = {https://www.usenix.org/conference/osdi22/presentation/yu}
+}
+
+@inproceedings{kwon2023vllm,
+  author    = {Woosuk Kwon and Zhuohan Li and Siyuan Zhuang and Ying Sheng and Lianmin Zheng and Cody Hao Yu and Joseph E. Gonzalez and Hao Zhang and Ion Stoica},
+  title     = {Efficient Memory Management for Large Language Model Serving with {PagedAttention}},
+  booktitle = {Proceedings of the 29th Symposium on Operating Systems Principles},
+  series    = {SOSP '23},
+  year      = {2023},
+  month     = oct,
+  pages     = {611--626},
+  publisher = {ACM},
+  doi       = {10.1145/3600006.3613165},
+  url       = {https://doi.org/10.1145/3600006.3613165},
+  note      = {Bibliographic record from the DOI registry (doi.org content negotiation); author list as on arXiv:2309.06180}
+}
+
+@inproceedings{zhong2024distserve,
+  author    = {Yinmin Zhong and Shengyu Liu and Junda Chen and Jianbo Hu and Yibo Zhu and Xuanzhe Liu and Xin Jin and Hao Zhang},
+  title     = {{DistServe}: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving},
+  booktitle = {18th USENIX Symposium on Operating Systems Design and Implementation (OSDI 24)},
+  year      = {2024},
+  month     = jul,
+  isbn      = {978-1-939133-40-3},
+  address   = {Santa Clara, CA},
+  pages     = {193--210},
+  publisher = {USENIX Association},
+  url       = {https://www.usenix.org/conference/osdi24/presentation/zhong-yinmin}
+}
+
+@inproceedings{patel2024splitwise,
+  author    = {Pratyush Patel and Esha Choukse and Chaojie Zhang and Aashaka Shah and {\'I}{\~n}igo Goiri and Saeed Maleki and Ricardo Bianchini},
+  title     = {Splitwise: Efficient Generative {LLM} Inference Using Phase Splitting},
+  booktitle = {2024 ACM/IEEE 51st Annual International Symposium on Computer Architecture (ISCA)},
+  year      = {2024},
+  month     = jun,
+  pages     = {118--132},
+  publisher = {IEEE},
+  doi       = {10.1109/ISCA59077.2024.00019},
+  url       = {https://doi.org/10.1109/ISCA59077.2024.00019},
+  note      = {Bibliographic record from the DOI registry (doi.org content negotiation); abstract read from arXiv:2311.18677}
+}
+
+@inproceedings{wu2024loongserve,
+  author    = {Bingyang Wu and Shengyu Liu and Yinmin Zhong and Peng Sun and Xuanzhe Liu and Xin Jin},
+  title     = {{LoongServe}: Efficiently Serving Long-Context Large Language Models with Elastic Sequence Parallelism},
+  booktitle = {Proceedings of the ACM SIGOPS 30th Symposium on Operating Systems Principles},
+  series    = {SOSP '24},
+  year      = {2024},
+  month     = nov,
+  pages     = {640--654},
+  publisher = {ACM},
+  doi       = {10.1145/3694715.3695948},
+  url       = {https://doi.org/10.1145/3694715.3695948},
+  note      = {Bibliographic record from the DOI registry (doi.org content negotiation); abstract read from arXiv:2404.09526}
+}
+
+@inproceedings{sun2024llumnix,
+  author    = {Biao Sun and Ziming Huang and Hanyu Zhao and Wencong Xiao and Xinyi Zhang and Yong Li and Wei Lin},
+  title     = {Llumnix: Dynamic Scheduling for Large Language Model Serving},
+  booktitle = {18th USENIX Symposium on Operating Systems Design and Implementation (OSDI 24)},
+  year      = {2024},
+  month     = jul,
+  isbn      = {978-1-939133-40-3},
+  address   = {Santa Clara, CA},
+  pages     = {173--191},
+  publisher = {USENIX Association},
+  url       = {https://www.usenix.org/conference/osdi24/presentation/sun-biao}
+}
+
+@inproceedings{qin2025mooncake,
+  author    = {Ruoyu Qin and Zheming Li and Weiran He and Jialei Cui and Feng Ren and Mingxing Zhang and Yongwei Wu and Weimin Zheng and Xinran Xu},
+  title     = {Mooncake: Trading More Storage for Less Computation {\textemdash} A {KVCache-centric} Architecture for Serving {LLM} Chatbot},
+  booktitle = {23rd USENIX Conference on File and Storage Technologies (FAST 25)},
+  year      = {2025},
+  month     = feb,
+  isbn      = {978-1-939133-45-8},
+  address   = {Santa Clara, CA},
+  pages     = {155--170},
+  publisher = {USENIX Association},
+  url       = {https://www.usenix.org/conference/fast25/presentation/qin}
+}
+
+@inproceedings{stojkovic2025dynamollm,
+  author    = {Jovan Stojkovic and Chaojie Zhang and {\'I}{\~n}igo Goiri and Josep Torrellas and Esha Choukse},
+  title     = {{DynamoLLM}: Designing {LLM} Inference Clusters for Performance and Energy Efficiency},
+  booktitle = {2025 IEEE International Symposium on High Performance Computer Architecture (HPCA)},
+  year      = {2025},
+  month     = mar,
+  pages     = {1348--1362},
+  publisher = {IEEE},
+  doi       = {10.1109/HPCA61900.2025.00102},
+  url       = {https://doi.org/10.1109/HPCA61900.2025.00102},
+  note      = {DOI shown on arXiv:2408.00741; pages from the DOI registry record}
+}
+
+% ---------------------------------------------------------------------------
+% 2. Scheduling: head-of-line blocking, length-aware / SJF-style, fairness, QoE
+% ---------------------------------------------------------------------------
+
+@misc{wu2023fastserve,
+  author        = {Bingyang Wu and Yinmin Zhong and Zili Zhang and Shengyu Liu and Fangyue Liu and Yuanhang Sun and Gang Huang and Xuanzhe Liu and Xin Jin},
+  title         = {Fast Distributed Inference Serving for Large Language Models},
+  year          = {2023},
+  eprint        = {2305.05920},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2305.05920},
+  note          = {FastServe. v3 dated 2024-09-25. No peer-reviewed venue record was found, so none is claimed}
+}
+
+@inproceedings{fu2024efficient,
+  author    = {Yichao Fu and Siqi Zhu and Runlong Su and Aurick Qiao and Ion Stoica and Hao Zhang},
+  title     = {Efficient {LLM} Scheduling by Learning to Rank},
+  booktitle = {Advances in Neural Information Processing Systems},
+  volume    = {37},
+  year      = {2024},
+  pages     = {59006--59029},
+  publisher = {Curran Associates, Inc.},
+  doi       = {10.52202/079017-1882},
+  url       = {https://proceedings.neurips.cc/paper_files/paper/2024/hash/6c8985579293e0209bdaa4f21bb1d237-Abstract-Conference.html}
+}
+
+@inproceedings{jin2023s3,
+  author    = {Yunho Jin and Chun-Feng Wu and David Brooks and Gu-Yeon Wei},
+  title     = {{$S^3$}: Increasing {GPU} Utilization during Generative Inference for Higher Throughput},
+  booktitle = {Advances in Neural Information Processing Systems},
+  volume    = {36},
+  year      = {2023},
+  pages     = {18015--18027},
+  publisher = {Curran Associates, Inc.},
+  doi       = {10.52202/075280-0791},
+  url       = {https://proceedings.neurips.cc/paper_files/paper/2023/hash/3a13be0c5dae69e0f08065f113fb10b8-Abstract-Conference.html}
+}
+
+@inproceedings{sheng2024fairness,
+  author    = {Ying Sheng and Shiyi Cao and Dacheng Li and Banghua Zhu and Zhuohan Li and Danyang Zhuo and Joseph E. Gonzalez and Ion Stoica},
+  title     = {Fairness in Serving Large Language Models},
+  booktitle = {18th USENIX Symposium on Operating Systems Design and Implementation (OSDI 24)},
+  year      = {2024},
+  month     = jul,
+  isbn      = {978-1-939133-40-3},
+  address   = {Santa Clara, CA},
+  pages     = {965--988},
+  publisher = {USENIX Association},
+  url       = {https://www.usenix.org/conference/osdi24/presentation/sheng},
+  note      = {Virtual Token Counter (VTC)}
+}
+
+@inproceedings{patke2024queue,
+  author    = {Archit Patke and Dhemath Reddy and Saurabh Jha and Haoran Qiu and Christian Pinto and Chandra Narayanaswami and Zbigniew Kalbarczyk and Ravishankar Iyer},
+  title     = {Queue Management for {SLO}-Oriented Large Language Model Serving},
+  booktitle = {Proceedings of the ACM Symposium on Cloud Computing},
+  series    = {SoCC '24},
+  year      = {2024},
+  month     = nov,
+  pages     = {18--35},
+  publisher = {ACM},
+  doi       = {10.1145/3698038.3698523},
+  url       = {https://doi.org/10.1145/3698038.3698523},
+  note      = {QLM. Bibliographic record from the DOI registry (doi.org content negotiation); abstract read from arXiv:2407.00047, whose abs page shows a truncated DOI}
+}
+
+@misc{liu2024andes,
+  author        = {Jiachen Liu and Jae-Won Chung and Zhiyu Wu and Fan Lai and Myungjin Lee and Mosharaf Chowdhury},
+  title         = {Andes: Defining and Enhancing Quality-of-Experience in {LLM}-Based Text Streaming Services},
+  year          = {2024},
+  eprint        = {2404.16283},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.DC},
+  url           = {https://arxiv.org/abs/2404.16283}
+}
+
+@misc{zhang2024pecsched,
+  author        = {Zeyu Zhang and Haiying Shen},
+  title         = {{PecSched}: Preemptive and Efficient Cluster Scheduling for {LLM} Inference},
+  year          = {2024},
+  eprint        = {2409.15104},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.DC},
+  url           = {https://arxiv.org/abs/2409.15104}
+}
+
+@misc{kossmann2024gpu,
+  author        = {Ferdi Kossmann and Bruce Fontaine and Daya Khudia and Michael Cafarella and Samuel Madden},
+  title         = {Is the {GPU} Half-Empty or Half-Full? Practical Scheduling Techniques for {LLMs}},
+  year          = {2024},
+  eprint        = {2410.17840},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2410.17840}
+}
+
+@misc{shahout2024dont,
+  author        = {Rana Shahout and Eran Malach and Chunwei Liu and Weifan Jiang and Minlan Yu and Michael Mitzenmacher},
+  title         = {Don't Stop Me Now: Embedding Based Scheduling for {LLMs}},
+  year          = {2024},
+  eprint        = {2410.01035},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2410.01035},
+  note          = {TRAIL}
+}
+
+@misc{ikram2025ascendra,
+  author        = {Azam Ikram and Xiang Li and Sameh Elnikety and Saurabh Bagchi},
+  title         = {Ascendra: Dynamic Request Prioritization for Efficient {LLM} Serving},
+  year          = {2025},
+  eprint        = {2504.20828},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2504.20828}
+}
+
+@misc{she2026laps,
+  author        = {Jianshu She and Zonghang Li and Hongchao Du and Shangyu Wu and Wenhao Zheng and Eric Xing and Zhengzhong Liu and Huaxiu Yao and Jason Xue and Qirong Ho},
+  title         = {{LAPS}: A Length-Aware-Prefill {LLM} Serving System},
+  year          = {2026},
+  eprint        = {2601.11589},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.DC},
+  url           = {https://arxiv.org/abs/2601.11589}
+}
+
+@misc{hsieh2026flowprefill,
+  author        = {Chia-chi Hsieh and Zan Zong and Xinyang Chen and Jianjiang Li and Jidong Zhai and Lijie Wen},
+  title         = {{FlowPrefill}: Decoupling Preemption from Prefill Scheduling Granularity to Mitigate Head-of-Line Blocking in {LLM} Serving},
+  year          = {2026},
+  eprint        = {2602.16603},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.DC},
+  url           = {https://arxiv.org/abs/2602.16603}
+}
+
+@misc{wang2026taming,
+  author        = {Qipeng Wang},
+  title         = {Taming Request Imbalance: {SLO}-Aware Scheduling for Disaggregated {LLM} Inference},
+  year          = {2026},
+  eprint        = {2605.02329},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.DC},
+  url           = {https://arxiv.org/abs/2605.02329},
+  note          = {Kairos. Abstract only was read}
+}
+
+@misc{liu2026fairness,
+  author        = {Haoxin Liu and Jiayi Wang and Yueshen Xu and Rui Li},
+  title         = {Fairness-Aware and Latency-Controllable Scheduling for Chunked-Prefill {LLM} Serving},
+  year          = {2026},
+  eprint        = {2606.09061},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.DC},
+  url           = {https://arxiv.org/abs/2606.09061}
+}
+
+@misc{song2026deadline,
+  author        = {Siyu Song and Qi Bai and Jinbo Hao and Kai Li and Chenchen Wang and Jiayu Sun},
+  title         = {Deadline-Aware Adaptive Prefill Chunking for Efficient Large Language Model Serving},
+  year          = {2026},
+  eprint        = {2609.07883},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2609.07883},
+  note          = {SLOWeave}
+}
+
+@inproceedings{liu2026quartz,
+  author    = {Zhipeng Liu and Yifan Zheng and Fanqi Kong and Ziming Zhao},
+  title     = {{QUARTZ}: Quantile-Aware Routing and Queueing for {TTFT} {SLO}s in {LLM} Serving},
+  booktitle = {Findings of the Association for Computational Linguistics: ACL 2026},
+  year      = {2026},
+  month     = jul,
+  address   = {San Diego, California, United States},
+  publisher = {Association for Computational Linguistics},
+  pages     = {37886--37896},
+  doi       = {10.18653/v1/2026.findings-acl.1888},
+  url       = {https://aclanthology.org/2026.findings-acl.1888/}
+}
+
+@misc{ramesh2026fluidpd,
+  author        = {Kartik Ramesh and Kaidi Fu and Zihan Zheng and Yi Zhao and Jiahuan Yu and Fabio Oliveira and Carlos H. A. Costa and Minjia Zhang},
+  title         = {{FluidPD}: In-Place Elasticity for {SLO}-Aware Prefill-Decode Disaggregated {LLM} Serving},
+  year          = {2026},
+  eprint        = {2610.06917},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2610.06917},
+  note          = {v2 dated 2026-11-24}
+}
+
+% ---------------------------------------------------------------------------
+% 3. Workload characterization, traces, measurement reports
+% ---------------------------------------------------------------------------
+
+@inproceedings{xiang2026servegen,
+  author    = {Yuxing Xiang and Xue Li and Kun Qian and Yan Zhang and Wenyuan Yu and Ennan Zhai and Xin Jin and Jingren Zhou},
+  title     = {{ServeGen}: Workload Characterization and Generation of Large Language Model Serving in Production},
+  booktitle = {23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI 26)},
+  year      = {2026},
+  month     = may,
+  isbn      = {978-1-939133-54-0},
+  address   = {Renton, WA},
+  pages     = {1845--1859},
+  publisher = {USENIX Association},
+  url       = {https://www.usenix.org/conference/nsdi26/presentation/xiang-servegen},
+  note      = {Full text read from arXiv:2505.09999 (HTML, v3); the arXiv record lists six of the eight authors}
+}
+
+@inproceedings{wang2025burstgpt,
+  author    = {Yuxin Wang and Yuhan Chen and Zeyu Li and Xueze Kang and Yuchu Fang and Yeju Zhou and Yang Zheng and Zhenheng Tang and Xin He and Rui Guo and Xin Wang and Qiang Wang and Amelie Chi Zhou and Xiaowen Chu},
+  title     = {{BurstGPT}: A Real-World Workload Dataset to Optimize {LLM} Serving Systems},
+  booktitle = {Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2},
+  year      = {2025},
+  month     = aug,
+  pages     = {5831--5841},
+  doi       = {10.1145/3711896.3737413},
+  url       = {https://doi.org/10.1145/3711896.3737413},
+  note      = {Bibliographic record from the Crossref REST API; abstract read from arXiv:2401.17644 (v5)}
+}
+
+@misc{azure2023llmtrace,
+  author       = {{Microsoft Azure}},
+  title        = {Azure {LLM} Inference Trace 2023},
+  year         = {2023},
+  howpublished = {Dataset description in the AzurePublicDataset GitHub repository},
+  url          = {https://github.com/Azure/AzurePublicDataset/blob/master/AzureLLMInferenceDataset2023.md},
+  note         = {Trace released with Splitwise (ISCA 2024); CC-BY license per the description. Accessed 2026-11-27}
+}
+
+@misc{nixon2026year,
+  author        = {William Nixon and Jon Durbin and Florian Standhartinger and Haryadi S. Gunawi and Juncheng Yang},
+  title         = {A Year in {LLM} Serving: Workload Evolution, Caching and Load-Balancing},
+  year          = {2026},
+  eprint        = {2608.13573},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2608.13573}
+}
+
+@misc{verma2026inference,
+  author        = {Luv Verma},
+  title         = {Inference for Reasoning Models: Practical Lessons from Evaluation and Serving},
+  year          = {2026},
+  eprint        = {2611.10845},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  doi           = {10.5281/zenodo.21754285},
+  url           = {https://arxiv.org/abs/2611.10845},
+  note          = {Book, first edition, version 1.0 (August 2026), 217 pages; DOI as shown on the arXiv abs page. Not peer reviewed as far as the fetched pages show}
+}
+
+@misc{anwar2026controlled,
+  author        = {Muhammad Faizan Anwar and Sina Keshvadi},
+  title         = {A Controlled Experimental Evaluation of Configuration and Cache Architecture in {LLM} Serving Engines},
+  year          = {2026},
+  eprint        = {2611.05991},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.DC},
+  url           = {https://arxiv.org/abs/2611.05991},
+  note          = {Abstract only was read}
+}
+
+% ---------------------------------------------------------------------------
+% 4. Dataset
+% ---------------------------------------------------------------------------
+
+@inproceedings{bai2024longbench,
+  author    = {Yushi Bai and Xin Lv and Jiajie Zhang and Hongchang Lyu and Jiankai Tang and Zhidian Huang and Zhengxiao Du and Xiao Liu and Aohan Zeng and Lei Hou and Yuxiao Dong and Jie Tang and Juanzi Li},
+  title     = {{LongBench}: A Bilingual, Multitask Benchmark for Long Context Understanding},
+  booktitle = {Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  year      = {2024},
+  month     = aug,
+  address   = {Bangkok, Thailand},
+  publisher = {Association for Computational Linguistics},
+  pages     = {3119--3137},
+  doi       = {10.18653/v1/2024.acl-long.172},
+  url       = {https://aclanthology.org/2024.acl-long.172/}
+}
+
+@inproceedings{yang2018hotpotqa,
+  author    = {Zhilin Yang and Peng Qi and Saizheng Zhang and Yoshua Bengio and William Cohen and Ruslan Salakhutdinov and Christopher D. Manning},
+  title     = {{HotpotQA}: A Dataset for Diverse, Explainable Multi-hop Question Answering},
+  booktitle = {Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing},
+  year      = {2018},
+  month     = oct # "--" # nov,
+  address   = {Brussels, Belgium},
+  publisher = {Association for Computational Linguistics},
+  pages     = {2369--2380},
+  doi       = {10.18653/v1/D18-1259},
+  url       = {https://aclanthology.org/D18-1259/}
+}
+
+@misc{zaiorg2023longbenchdata,
+  author       = {{zai-org}},
+  title        = {{LongBench} dataset card (includes {LongBench-E})},
+  year         = {2023},
+  howpublished = {Hugging Face dataset repository \texttt{zai-org/LongBench}},
+  url          = {https://huggingface.co/datasets/zai-org/LongBench},
+  note         = {Card text read from the repository README. The card front matter declares no license field. Accessed 2026-11-27}
+}
+
+@misc{thudm2023longbenchrepo,
+  author       = {{THUDM}},
+  title        = {{LongBench} code repository},
+  year         = {2023},
+  howpublished = {GitHub repository \texttt{THUDM/LongBench}},
+  url          = {https://github.com/THUDM/LongBench},
+  note         = {MIT License (LICENSE file: ``Copyright (c) 2023 THU-KEG \& Zhipu AI''). The top-level README now describes LongBench v2; v1 files are under \texttt{LongBench/}. Accessed 2026-11-27}
+}
+
+% ---------------------------------------------------------------------------
+% 5. vLLM documentation, release notes, source (version v0.34.0 unless stated)
+% ---------------------------------------------------------------------------
+
+@misc{vllm2026optimization,
+  author       = {{vLLM Team}},
+  title        = {Optimization and Tuning},
+  year         = {2026},
+  howpublished = {vLLM documentation, version v0.34.0},
+  url          = {https://docs.vllm.ai/en/v0.34.0/configuration/optimization/},
+  note         = {Page footer date: November 12, 2026. Accessed 2026-11-27}
+}
+
+@misc{vllm2026servecli,
+  author       = {{vLLM Team}},
+  title        = {\texttt{vllm serve} {CLI} reference ({SchedulerConfig} section)},
+  year         = {2026},
+  howpublished = {vLLM documentation, version v0.34.0},
+  url          = {https://docs.vllm.ai/en/v0.34.0/cli/serve/},
+  note         = {Accessed 2026-11-27}
+}
+
+@misc{vllm2026schedulerconfig,
+  author       = {{vLLM Team}},
+  title        = {\texttt{vllm.config.scheduler} {API} reference},
+  year         = {2026},
+  howpublished = {vLLM documentation, version v0.34.0},
+  url          = {https://docs.vllm.ai/en/v0.34.0/api/vllm/config/scheduler/},
+  note         = {Accessed 2026-11-27}
+}
+
+@misc{vllm2026benchcli,
+  author       = {{vLLM Team}},
+  title        = {Benchmark {CLI}},
+  year         = {2026},
+  howpublished = {vLLM documentation, version v0.34.0},
+  url          = {https://docs.vllm.ai/en/v0.34.0/benchmarking/cli/},
+  note         = {Page footer date: November 3, 2026. Accessed 2026-11-27}
+}
+
+@misc{vllm2026benchserve,
+  author       = {{vLLM Team}},
+  title        = {\texttt{vllm bench serve} argument reference},
+  year         = {2026},
+  howpublished = {vLLM documentation, version v0.34.0},
+  url          = {https://docs.vllm.ai/en/v0.34.0/cli/bench/serve/},
+  note         = {Accessed 2026-11-27}
+}
+
+@misc{vllm2026prodmetrics,
+  author       = {{vLLM Team}},
+  title        = {Production Metrics},
+  year         = {2026},
+  howpublished = {vLLM documentation, version v0.34.0},
+  url          = {https://docs.vllm.ai/en/v0.34.0/usage/metrics/},
+  note         = {Page footer date: November 16, 2026. Accessed 2026-11-27}
+}
+
+@misc{vllm2026metricsdesign,
+  author       = {{vLLM Team}},
+  title        = {Metrics (design document)},
+  year         = {2026},
+  howpublished = {vLLM documentation, version v0.34.0},
+  url          = {https://docs.vllm.ai/en/v0.34.0/design/metrics/},
+  note         = {Accessed 2026-11-27}
+}
+
+@misc{vllm2026release034,
+  author       = {{vLLM Team}},
+  title        = {{vLLM} v0.34.0 release notes},
+  year         = {2026},
+  howpublished = {GitHub release, published 2026-11-16},
+  url          = {https://github.com/vllm-project/vllm/releases/tag/v0.34.0},
+  note         = {Accessed 2026-11-27}
+}
+
+@misc{vllm2026release027,
+  author       = {{vLLM Team}},
+  title        = {{vLLM} v0.27.0 release notes},
+  year         = {2026},
+  howpublished = {GitHub release, published 2026-08-10},
+  url          = {https://github.com/vllm-project/vllm/releases/tag/v0.27.0},
+  note         = {Records the removal of \texttt{max\_num\_partial\_prefills} and \texttt{max\_long\_partial\_prefills} (\#49244). Accessed 2026-11-27}
+}
+
+@misc{vllm2026schedulersrc,
+  author       = {{vLLM Team}},
+  title        = {\texttt{vllm/v1/core/sched/scheduler.py} at tag v0.34.0},
+  year         = {2026},
+  howpublished = {Source file in the vllm-project/vllm GitHub repository},
+  url          = {https://github.com/vllm-project/vllm/blob/v0.34.0/vllm/v1/core/sched/scheduler.py},
+  note         = {Fetched as raw text from raw.githubusercontent.com. Accessed 2026-11-27}
+}
+
+% ---------------------------------------------------------------------------
+% 6. vLLM GitHub issues and pull requests (author = GitHub login)
+% ---------------------------------------------------------------------------
+
+@misc{joerunde2025partial,
+  author       = {{joerunde}},
+  title        = {[Core] Reduce {TTFT} with concurrent partial prefills},
+  year         = {2025},
+  howpublished = {Pull request \#10235, vllm-project/vllm. Opened 2024-11-11, merged 2025-02-14},
+  url          = {https://github.com/vllm-project/vllm/pull/10235},
+  note         = {Introduced \texttt{max\_num\_partial\_prefills} and \texttt{max\_long\_partial\_prefills} in the V0 scheduler. Accessed 2026-11-27}
+}
+
+@misc{eransh2025partial,
+  author       = {{eransh777}},
+  title        = {[Feature]: max-num-partial-prefills in {V1}},
+  year         = {2025},
+  howpublished = {Issue \#21674, vllm-project/vllm. Opened 2025-07-27, closed as not planned 2026-08-16},
+  url          = {https://github.com/vllm-project/vllm/issues/21674},
+  note         = {Accessed 2026-11-27}
+}
+
+@misc{dmitriishubin2026partial,
+  author       = {{DmitriiShubin}},
+  title        = {[Bug]: max-num-partial-prefills failes on {V1} engine start},
+  year         = {2026},
+  howpublished = {Issue \#39737, vllm-project/vllm. Opened 2026-04-13, open when accessed},
+  url          = {https://github.com/vllm-project/vllm/issues/39737},
+  note         = {Title spelling as on GitHub. Accessed 2026-11-27}
+}
+
+@misc{nicklucche2026remove,
+  author       = {{NickLucche}},
+  title        = {[Misc] Remove old now unsupported \texttt{max\_num\_partial\_prefills} and \texttt{max\_long\_partial\_prefills}},
+  year         = {2026},
+  howpublished = {Pull request \#49244, vllm-project/vllm. Merged 2026-07-21},
+  url          = {https://github.com/vllm-project/vllm/pull/49244},
+  note         = {Accessed 2026-11-27}
+}
+
+@misc{robertgshaw2026soften,
+  author       = {{robertgshaw2-redhat}},
+  title        = {[Scheduler] Soften Long Prefill Tokens Threshhold},
+  year         = {2026},
+  howpublished = {Pull request \#57951, vllm-project/vllm. Merged 2026-09-22},
+  url          = {https://github.com/vllm-project/vllm/pull/57951},
+  note         = {Title spelling as on GitHub. Accessed 2026-11-27}
+}
+
+@misc{robertgshaw2026adaptive,
+  author       = {{robertgshaw2-redhat}},
+  title        = {[Scheduler] Tune --long-prefill-token-threshold adaptiveness},
+  year         = {2026},
+  howpublished = {Pull request \#58459, vllm-project/vllm. Merged 2026-09-24},
+  url          = {https://github.com/vllm-project/vllm/pull/58459},
+  note         = {Accessed 2026-11-27}
+}
+
+@misc{devtyagi2026srpf,
+  author       = {{devtyagi3909}},
+  title        = {[RFC] feat(scheduler): implement Shortest Remaining Prefill First ({SRPF}) policy with starvation aging},
+  year         = {2026},
+  howpublished = {Pull request \#58420, vllm-project/vllm. Opened 2026-09-23, open (not merged) when accessed},
+  url          = {https://github.com/vllm-project/vllm/pull/58420},
+  note         = {Accessed 2026-11-27}
+}
+
+@misc{rnxrx2026threshold,
+  author       = {{rnxrx}},
+  title        = {[Bug]: \texttt{--long-prefill-token-threshold} no longer protects short requests behind a long prefill since v0.31.0 (lone-request exemption, \#57951)},
+  year         = {2026},
+  howpublished = {Issue \#60476, vllm-project/vllm. Opened 2026-10-07, open when accessed},
+  url          = {https://github.com/vllm-project/vllm/issues/60476},
+  note         = {Accessed 2026-11-27}
+}
+
+@misc{heyufeng2026schedule,
+  author       = {{he-yufeng}},
+  title        = {[Bugfix][Scheduler] Do not schedule ahead of an uncapped lone prefill chunk},
+  year         = {2026},
+  howpublished = {Pull request \#60485, vllm-project/vllm. Opened 2026-10-07, open (not merged) when accessed},
+  url          = {https://github.com/vllm-project/vllm/pull/60485},
+  note         = {Accessed 2026-11-27}
+}

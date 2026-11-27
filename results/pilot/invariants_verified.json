@@ -1,0 +1,26 @@
+{
+  "blocks": [
+    {
+      "budget": 512,
+      "load": "high",
+      "seed": 9001,
+      "arms_present": [
+        "A_distributed"
+      ],
+      "complete": false
+    },
+    {
+      "budget": 2048,
+      "load": "high",
+      "seed": 9001,
+      "arms_present": [
+        "A_distributed"
+      ],
+      "complete": false
+    }
+  ],
+  "all_ok": false,
+  "n_blocks": 2,
+  "n_blocks_output_tokens_equal": 0,
+  "n_blocks_total_tokens_equal": 0
+}

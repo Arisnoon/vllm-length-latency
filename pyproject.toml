@@ -1,0 +1,29 @@
+[project]
+name = "vllm-length-latency"
+version = "0.1.0"
+description = "Controlled experiment: temporal clustering of long prompts vs short-request tail latency in vLLM"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "aiohttp>=3.14.5",
+    "matplotlib>=3.11.2",
+    "nvidia-ml-py>=13.615.71",
+    "pandas>=3.1.1",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "pyyaml>=6.0.4",
+    "scipy>=1.18.1",
+    "vllm>=0.34.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lenlat"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

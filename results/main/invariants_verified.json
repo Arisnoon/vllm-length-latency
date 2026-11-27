@@ -1,0 +1,728 @@
+{
+  "blocks": [
+    {
+      "budget": 512,
+      "load": "high",
+      "seed": 101,
+      "arms_present": [
+        "A_distributed",
+        "B_clustered",
+        "C_shuffled"
+      ],
+      "arms": {
+        "A_distributed": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 2383338,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 380,
+          "n_ok": 380,
+          "served_input_tokens": 2383338,
+          "output_tokens": 2245,
+          "terminal_long_dataset_id": "af9d8c20fdfa2ae16a43216cb6af05d0d3b21d9f378d789d",
+          "terminal_long_scheduled_at": 299.578265,
+          "dispatch_lag_max_s": 0.00014362200090500002
+        },
+        "B_clustered": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 2383338,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 380,
+          "n_ok": 380,
+          "served_input_tokens": 2383338,
+          "output_tokens": 2243,
+          "terminal_long_dataset_id": "af9d8c20fdfa2ae16a43216cb6af05d0d3b21d9f378d789d",
+          "terminal_long_scheduled_at": 299.578265,
+          "dispatch_lag_max_s": 0.00013300100181300002
+        },
+        "C_shuffled": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 2383338,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 380,
+          "n_ok": 380,
+          "served_input_tokens": 2383338,
+          "output_tokens": 2243,
+          "terminal_long_dataset_id": "af9d8c20fdfa2ae16a43216cb6af05d0d3b21d9f378d789d",
+          "terminal_long_scheduled_at": 299.578265,
+          "dispatch_lag_max_s": 0.00020082100309000002
+        }
+      },
+      "input_tokens_equal": true,
+      "output_tokens_equal": false,
+      "total_tokens_equal": false,
+      "terminal_equal": true,
+      "complete": true,
+      "invariants_ok": true
+    },
+    {
+      "budget": 512,
+      "load": "high",
+      "seed": 202,
+      "arms_present": [
+        "A_distributed",
+        "B_clustered",
+        "C_shuffled"
+      ],
+      "arms": {
+        "A_distributed": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 2377920,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 380,
+          "n_ok": 380,
+          "served_input_tokens": 2377920,
+          "output_tokens": 2226,
+          "terminal_long_dataset_id": "565b45f2de30ab72fc240bd91838596f44c01a33da9da499",
+          "terminal_long_scheduled_at": 299.514496,
+          "dispatch_lag_max_s": 0.00011447400174800001
+        },
+        "B_clustered": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 2377920,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 380,
+          "n_ok": 380,
+          "served_input_tokens": 2377920,
+          "output_tokens": 2226,
+          "terminal_long_dataset_id": "565b45f2de30ab72fc240bd91838596f44c01a33da9da499",
+          "terminal_long_scheduled_at": 299.514496,
+          "dispatch_lag_max_s": 0.000132920999021
+        },
+        "C_shuffled": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 2377920,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 380,
+          "n_ok": 380,
+          "served_input_tokens": 2377920,
+          "output_tokens": 2228,
+          "terminal_long_dataset_id": "565b45f2de30ab72fc240bd91838596f44c01a33da9da499",
+          "terminal_long_scheduled_at": 299.514496,
+          "dispatch_lag_max_s": 8.806299592833967e-05
+        }
+      },
+      "input_tokens_equal": true,
+      "output_tokens_equal": false,
+      "total_tokens_equal": false,
+      "terminal_equal": true,
+      "complete": true,
+      "invariants_ok": true
+    },
+    {
+      "budget": 512,
+      "load": "high",
+      "seed": 303,
+      "arms_present": [
+        "A_distributed",
+        "B_clustered",
+        "C_shuffled"
+      ],
+      "arms": {
+        "A_distributed": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 2379399,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 380,
+          "n_ok": 380,
+          "served_input_tokens": 2379399,
+          "output_tokens": 2237,
+          "terminal_long_dataset_id": "1c8e5b88bcc66fc4ab1f449f1d73000b65dca26f0adeaea8",
+          "terminal_long_scheduled_at": 299.535607,
+          "dispatch_lag_max_s": 9.614800364943223e-05
+        },
+        "B_clustered": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 2379399,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 380,
+          "n_ok": 380,
+          "served_input_tokens": 2379399,
+          "output_tokens": 2260,
+          "terminal_long_dataset_id": "1c8e5b88bcc66fc4ab1f449f1d73000b65dca26f0adeaea8",
+          "terminal_long_scheduled_at": 299.535607,
+          "dispatch_lag_max_s": 0.000103523001598
+        },
+        "C_shuffled": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 2379399,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 380,
+          "n_ok": 380,
+          "served_input_tokens": 2379399,
+          "output_tokens": 2260,
+          "terminal_long_dataset_id": "1c8e5b88bcc66fc4ab1f449f1d73000b65dca26f0adeaea8",
+          "terminal_long_scheduled_at": 299.535607,
+          "dispatch_lag_max_s": 8.182600140571594e-05
+        }
+      },
+      "input_tokens_equal": true,
+      "output_tokens_equal": false,
+      "total_tokens_equal": false,
+      "terminal_equal": true,
+      "complete": true,
+      "invariants_ok": true
+    },
+    {
+      "budget": 512,
+      "load": "low",
+      "seed": 101,
+      "arms_present": [
+        "A_distributed",
+        "B_clustered",
+        "C_shuffled"
+      ],
+      "arms": {
+        "A_distributed": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 1292266,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 230,
+          "n_ok": 230,
+          "served_input_tokens": 1292266,
+          "output_tokens": 1333,
+          "terminal_long_dataset_id": "8624d9d6e32f86e7fb8f13e128a1b602b4e3d3524fb51285",
+          "terminal_long_scheduled_at": 297.474788,
+          "dispatch_lag_max_s": 7.413300045300275e-05
+        },
+        "B_clustered": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 1292266,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 230,
+          "n_ok": 230,
+          "served_input_tokens": 1292266,
+          "output_tokens": 1334,
+          "terminal_long_dataset_id": "8624d9d6e32f86e7fb8f13e128a1b602b4e3d3524fb51285",
+          "terminal_long_scheduled_at": 297.474788,
+          "dispatch_lag_max_s": 0.00014896599896000001
+        },
+        "C_shuffled": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 1292266,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 230,
+          "n_ok": 230,
+          "served_input_tokens": 1292266,
+          "output_tokens": 1335,
+          "terminal_long_dataset_id": "8624d9d6e32f86e7fb8f13e128a1b602b4e3d3524fb51285",
+          "terminal_long_scheduled_at": 297.474788,
+          "dispatch_lag_max_s": 9.046499690157363e-05
+        }
+      },
+      "input_tokens_equal": true,
+      "output_tokens_equal": false,
+      "total_tokens_equal": false,
+      "terminal_equal": true,
+      "complete": true,
+      "invariants_ok": true
+    },
+    {
+      "budget": 512,
+      "load": "low",
+      "seed": 202,
+      "arms_present": [
+        "A_distributed",
+        "B_clustered",
+        "C_shuffled"
+      ],
+      "arms": {
+        "A_distributed": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 1296582,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 230,
+          "n_ok": 230,
+          "served_input_tokens": 1296582,
+          "output_tokens": 1406,
+          "terminal_long_dataset_id": "f20615e0448685d40d163f353996c04d1f18886424daebab",
+          "terminal_long_scheduled_at": 297.426149,
+          "dispatch_lag_max_s": 9.513800614513458e-05
+        },
+        "B_clustered": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 1296582,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 230,
+          "n_ok": 230,
+          "served_input_tokens": 1296582,
+          "output_tokens": 1406,
+          "terminal_long_dataset_id": "f20615e0448685d40d163f353996c04d1f18886424daebab",
+          "terminal_long_scheduled_at": 297.426149,
+          "dispatch_lag_max_s": 0.000128330000734
+        },
+        "C_shuffled": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 1296582,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 230,
+          "n_ok": 230,
+          "served_input_tokens": 1296582,
+          "output_tokens": 1406,
+          "terminal_long_dataset_id": "f20615e0448685d40d163f353996c04d1f18886424daebab",
+          "terminal_long_scheduled_at": 297.426149,
+          "dispatch_lag_max_s": 0.000103844999102
+        }
+      },
+      "input_tokens_equal": true,
+      "output_tokens_equal": true,
+      "total_tokens_equal": true,
+      "terminal_equal": true,
+      "complete": true,
+      "invariants_ok": true
+    },
+    {
+      "budget": 512,
+      "load": "low",
+      "seed": 303,
+      "arms_present": [
+        "A_distributed",
+        "B_clustered",
+        "C_shuffled"
+      ],
+      "arms": {
+        "A_distributed": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 1293515,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 230,
+          "n_ok": 230,
+          "served_input_tokens": 1293515,
+          "output_tokens": 1417,
+          "terminal_long_dataset_id": "b8498b4a243fb9cbca1c96ac7dc9a183d8cc52c475515bd6",
+          "terminal_long_scheduled_at": 297.815621,
+          "dispatch_lag_max_s": 9.566100197844209e-05
+        },
+        "B_clustered": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 1293515,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 230,
+          "n_ok": 230,
+          "served_input_tokens": 1293515,
+          "output_tokens": 1392,
+          "terminal_long_dataset_id": "b8498b4a243fb9cbca1c96ac7dc9a183d8cc52c475515bd6",
+          "terminal_long_scheduled_at": 297.815621,
+          "dispatch_lag_max_s": 6.827599281677976e-05
+        },
+        "C_shuffled": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 1293515,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 230,
+          "n_ok": 230,
+          "served_input_tokens": 1293515,
+          "output_tokens": 1415,
+          "terminal_long_dataset_id": "b8498b4a243fb9cbca1c96ac7dc9a183d8cc52c475515bd6",
+          "terminal_long_scheduled_at": 297.815621,
+          "dispatch_lag_max_s": 7.350600208155811e-05
+        }
+      },
+      "input_tokens_equal": true,
+      "output_tokens_equal": false,
+      "total_tokens_equal": false,
+      "terminal_equal": true,
+      "complete": true,
+      "invariants_ok": true
+    },
+    {
+      "budget": 2048,
+      "load": "high",
+      "seed": 101,
+      "arms_present": [
+        "A_distributed",
+        "B_clustered",
+        "C_shuffled"
+      ],
+      "arms": {
+        "A_distributed": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 2383338,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 380,
+          "n_ok": 380,
+          "served_input_tokens": 2383338,
+          "output_tokens": 2243,
+          "terminal_long_dataset_id": "af9d8c20fdfa2ae16a43216cb6af05d0d3b21d9f378d789d",
+          "terminal_long_scheduled_at": 299.578265,
+          "dispatch_lag_max_s": 0.00012602300193900002
+        },
+        "B_clustered": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 2383338,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 380,
+          "n_ok": 380,
+          "served_input_tokens": 2383338,
+          "output_tokens": 2239,
+          "terminal_long_dataset_id": "af9d8c20fdfa2ae16a43216cb6af05d0d3b21d9f378d789d",
+          "terminal_long_scheduled_at": 299.578265,
+          "dispatch_lag_max_s": 0.000136431997816
+        },
+        "C_shuffled": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 2383338,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 380,
+          "n_ok": 380,
+          "served_input_tokens": 2383338,
+          "output_tokens": 2237,
+          "terminal_long_dataset_id": "af9d8c20fdfa2ae16a43216cb6af05d0d3b21d9f378d789d",
+          "terminal_long_scheduled_at": 299.578265,
+          "dispatch_lag_max_s": 0.033889446000102005
+        }
+      },
+      "input_tokens_equal": true,
+      "output_tokens_equal": false,
+      "total_tokens_equal": false,
+      "terminal_equal": true,
+      "complete": true,
+      "invariants_ok": true
+    },
+    {
+      "budget": 2048,
+      "load": "high",
+      "seed": 202,
+      "arms_present": [
+        "A_distributed",
+        "B_clustered",
+        "C_shuffled"
+      ],
+      "arms": {
+        "A_distributed": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 2377920,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 380,
+          "n_ok": 380,
+          "served_input_tokens": 2377920,
+          "output_tokens": 2226,
+          "terminal_long_dataset_id": "565b45f2de30ab72fc240bd91838596f44c01a33da9da499",
+          "terminal_long_scheduled_at": 299.514496,
+          "dispatch_lag_max_s": 0.00011894299677800001
+        },
+        "B_clustered": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 2377920,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 380,
+          "n_ok": 380,
+          "served_input_tokens": 2377920,
+          "output_tokens": 2222,
+          "terminal_long_dataset_id": "565b45f2de30ab72fc240bd91838596f44c01a33da9da499",
+          "terminal_long_scheduled_at": 299.514496,
+          "dispatch_lag_max_s": 0.000131580000015
+        },
+        "C_shuffled": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 2377920,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 380,
+          "n_ok": 380,
+          "served_input_tokens": 2377920,
+          "output_tokens": 2222,
+          "terminal_long_dataset_id": "565b45f2de30ab72fc240bd91838596f44c01a33da9da499",
+          "terminal_long_scheduled_at": 299.514496,
+          "dispatch_lag_max_s": 9.182899884763175e-05
+        }
+      },
+      "input_tokens_equal": true,
+      "output_tokens_equal": false,
+      "total_tokens_equal": false,
+      "terminal_equal": true,
+      "complete": true,
+      "invariants_ok": true
+    },
+    {
+      "budget": 2048,
+      "load": "high",
+      "seed": 303,
+      "arms_present": [
+        "A_distributed",
+        "B_clustered",
+        "C_shuffled"
+      ],
+      "arms": {
+        "A_distributed": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 2379399,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 380,
+          "n_ok": 380,
+          "served_input_tokens": 2379399,
+          "output_tokens": 2256,
+          "terminal_long_dataset_id": "1c8e5b88bcc66fc4ab1f449f1d73000b65dca26f0adeaea8",
+          "terminal_long_scheduled_at": 299.535607,
+          "dispatch_lag_max_s": 0.00010382499749500001
+        },
+        "B_clustered": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 2379399,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 380,
+          "n_ok": 380,
+          "served_input_tokens": 2379399,
+          "output_tokens": 2256,
+          "terminal_long_dataset_id": "1c8e5b88bcc66fc4ab1f449f1d73000b65dca26f0adeaea8",
+          "terminal_long_scheduled_at": 299.535607,
+          "dispatch_lag_max_s": 0.00015207100659600002
+        },
+        "C_shuffled": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 2379399,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 380,
+          "n_ok": 380,
+          "served_input_tokens": 2379399,
+          "output_tokens": 2256,
+          "terminal_long_dataset_id": "1c8e5b88bcc66fc4ab1f449f1d73000b65dca26f0adeaea8",
+          "terminal_long_scheduled_at": 299.535607,
+          "dispatch_lag_max_s": 0.000125188998936
+        }
+      },
+      "input_tokens_equal": true,
+      "output_tokens_equal": true,
+      "total_tokens_equal": true,
+      "terminal_equal": true,
+      "complete": true,
+      "invariants_ok": true
+    },
+    {
+      "budget": 2048,
+      "load": "low",
+      "seed": 101,
+      "arms_present": [
+        "A_distributed",
+        "B_clustered",
+        "C_shuffled"
+      ],
+      "arms": {
+        "A_distributed": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 1292266,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 230,
+          "n_ok": 230,
+          "served_input_tokens": 1292266,
+          "output_tokens": 1333,
+          "terminal_long_dataset_id": "8624d9d6e32f86e7fb8f13e128a1b602b4e3d3524fb51285",
+          "terminal_long_scheduled_at": 297.474788,
+          "dispatch_lag_max_s": 0.00012424100350400002
+        },
+        "B_clustered": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 1292266,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 230,
+          "n_ok": 230,
+          "served_input_tokens": 1292266,
+          "output_tokens": 1334,
+          "terminal_long_dataset_id": "8624d9d6e32f86e7fb8f13e128a1b602b4e3d3524fb51285",
+          "terminal_long_scheduled_at": 297.474788,
+          "dispatch_lag_max_s": 6.617799954256043e-05
+        },
+        "C_shuffled": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 1292266,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 230,
+          "n_ok": 230,
+          "served_input_tokens": 1292266,
+          "output_tokens": 1333,
+          "terminal_long_dataset_id": "8624d9d6e32f86e7fb8f13e128a1b602b4e3d3524fb51285",
+          "terminal_long_scheduled_at": 297.474788,
+          "dispatch_lag_max_s": 0.00019916000019200002
+        }
+      },
+      "input_tokens_equal": true,
+      "output_tokens_equal": false,
+      "total_tokens_equal": false,
+      "terminal_equal": true,
+      "complete": true,
+      "invariants_ok": true
+    },
+    {
+      "budget": 2048,
+      "load": "low",
+      "seed": 202,
+      "arms_present": [
+        "A_distributed",
+        "B_clustered",
+        "C_shuffled"
+      ],
+      "arms": {
+        "A_distributed": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 1296582,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 230,
+          "n_ok": 230,
+          "served_input_tokens": 1296582,
+          "output_tokens": 1405,
+          "terminal_long_dataset_id": "f20615e0448685d40d163f353996c04d1f18886424daebab",
+          "terminal_long_scheduled_at": 297.426149,
+          "dispatch_lag_max_s": 0.00010009599645800001
+        },
+        "B_clustered": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 1296582,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 230,
+          "n_ok": 230,
+          "served_input_tokens": 1296582,
+          "output_tokens": 1401,
+          "terminal_long_dataset_id": "f20615e0448685d40d163f353996c04d1f18886424daebab",
+          "terminal_long_scheduled_at": 297.426149,
+          "dispatch_lag_max_s": 9.57769989327062e-05
+        },
+        "C_shuffled": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 1296582,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 230,
+          "n_ok": 230,
+          "served_input_tokens": 1296582,
+          "output_tokens": 1401,
+          "terminal_long_dataset_id": "f20615e0448685d40d163f353996c04d1f18886424daebab",
+          "terminal_long_scheduled_at": 297.426149,
+          "dispatch_lag_max_s": 0.00015691999942600001
+        }
+      },
+      "input_tokens_equal": true,
+      "output_tokens_equal": false,
+      "total_tokens_equal": false,
+      "terminal_equal": true,
+      "complete": true,
+      "invariants_ok": true
+    },
+    {
+      "budget": 2048,
+      "load": "low",
+      "seed": 303,
+      "arms_present": [
+        "A_distributed",
+        "B_clustered",
+        "C_shuffled"
+      ],
+      "arms": {
+        "A_distributed": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 1293515,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 230,
+          "n_ok": 230,
+          "served_input_tokens": 1293515,
+          "output_tokens": 1415,
+          "terminal_long_dataset_id": "b8498b4a243fb9cbca1c96ac7dc9a183d8cc52c475515bd6",
+          "terminal_long_scheduled_at": 297.815621,
+          "dispatch_lag_max_s": 0.000101391000498
+        },
+        "B_clustered": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 1293515,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 230,
+          "n_ok": 230,
+          "served_input_tokens": 1293515,
+          "output_tokens": 1411,
+          "terminal_long_dataset_id": "b8498b4a243fb9cbca1c96ac7dc9a183d8cc52c475515bd6",
+          "terminal_long_scheduled_at": 297.815621,
+          "dispatch_lag_max_s": 8.814499597065152e-05
+        },
+        "C_shuffled": {
+          "same_request_multiset": true,
+          "same_scheduled_timestamps": true,
+          "same_probe_schedule": true,
+          "scheduled_input_tokens": 1293515,
+          "served_prompt_tokens_match_manifest": true,
+          "n_requests": 230,
+          "n_ok": 230,
+          "served_input_tokens": 1293515,
+          "output_tokens": 1415,
+          "terminal_long_dataset_id": "b8498b4a243fb9cbca1c96ac7dc9a183d8cc52c475515bd6",
+          "terminal_long_scheduled_at": 297.815621,
+          "dispatch_lag_max_s": 0.000128108003991
+        }
+      },
+      "input_tokens_equal": true,
+      "output_tokens_equal": false,
+      "total_tokens_equal": false,
+      "terminal_equal": true,
+      "complete": true,
+      "invariants_ok": true
+    }
+  ],
+  "all_ok": true,
+  "n_blocks": 12,
+  "n_blocks_output_tokens_equal": 2,
+  "n_blocks_total_tokens_equal": 2
+}

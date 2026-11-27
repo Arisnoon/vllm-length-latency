@@ -1,0 +1,70 @@
+{
+  "high_level": 0,
+  "high_target_utilisation": 0.7,
+  "applied_derived": {
+    "  probe_period_s: ": [
+      "2.0",
+      "3.0"
+    ],
+    "    low: \\{bg_period_s: ": [
+      "2.0",
+      "2.65"
+    ],
+    "    high: \\{bg_period_s: ": [
+      "1.0",
+      "1.0"
+    ],
+    "    window_s: ": [
+      "10",
+      "12.0"
+    ],
+    "  deadline_s: ": [
+      "5.0",
+      "6.0"
+    ],
+    "  max_tokens: ": [
+      "32",
+      "64"
+    ]
+  },
+  "stability_history": [
+    {
+      "high_level": 0,
+      "runs": [
+        {
+          "run_id": "s9001_b2048_high_A_distributed",
+          "stable": true,
+          "n_failed": 0,
+          "waiting_at_exposure_end": 0.0,
+          "drift_ratio": 0.9790046228248378,
+          "p95_first_third": 1.645328003000031,
+          "p95_last_third": 1.610783721000189
+        },
+        {
+          "run_id": "s9001_b512_high_A_distributed",
+          "stable": true,
+          "n_failed": 0,
+          "waiting_at_exposure_end": 0.0,
+          "drift_ratio": 0.9923003143405765,
+          "p95_first_third": 1.9038016160011462,
+          "p95_last_third": 1.889142942000035
+        }
+      ]
+    }
+  ],
+  "applied_check": {
+    "    tolerance: ": [
+      "1.10",
+      "1.10"
+    ],
+    "    tolerance_raw: ": [
+      "1.10",
+      "1.15"
+    ],
+    "protocol_version: ": [
+      "0-draft",
+      "1"
+    ]
+  },
+  "stable": true
+}

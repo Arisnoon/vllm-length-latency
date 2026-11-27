@@ -1,0 +1,169 @@
+{
+  "arm": "A_distributed",
+  "arm_position_in_block": 1,
+  "budget": 512,
+  "client": {
+    "busy_poll": true
+  },
+  "clock": "time.monotonic (CLOCK_MONOTONIC); t0_mono is schedule time 0",
+  "config": "configs/study.yaml",
+  "dispatch": {
+    "max_s": 9.566100197844207e-05,
+    "min_s": 3.3458003599662334e-05,
+    "n": 230,
+    "p50_s": 4.723600432043895e-05,
+    "p99_s": 8.568491677579008e-05
+  },
+  "errors": [],
+  "exec_index": 28,
+  "generation": {
+    "max_tokens": 64,
+    "seed": 0,
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "idle_after": {
+    "idle": true,
+    "running": 0.0,
+    "waited_s": 2.0249399390013423,
+    "waiting": 0.0
+  },
+  "idle_before": {
+    "idle": true,
+    "running": 0.0,
+    "waited_s": 2.0177663520007627,
+    "waiting": 0.0
+  },
+  "limits": {
+    "dispatch_lag_max_s": 0.05,
+    "dispatch_lag_p99_s": 0.01,
+    "inter_run_pause_s": 5,
+    "request_timeout_s": 120,
+    "telemetry_interval_s": 0.5
+  },
+  "load": "low",
+  "model": {
+    "dtype": "bfloat16",
+    "hf_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "local_dir": "models/Qwen--Qwen2.5-1.5B-Instruct@989aa7980e4c",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "served_name": "qwen2.5-1.5b-instruct"
+  },
+  "n_failed": 0,
+  "n_requests": 230,
+  "pre_warmup_idle": {
+    "idle": true,
+    "running": 0.0,
+    "waited_s": 2.017478964997281,
+    "waiting": 0.0
+  },
+  "protocol_hash": "5981af065b7d83d01cf402f7b2cd3bb4ab5839bfd094b10f07006d79c47cefdc",
+  "run_id": "s303_b512_low_A_distributed",
+  "seed": 303,
+  "server": {
+    "cuda_visible_devices": 0,
+    "env": {},
+    "extra_args": [
+      "--enable-chunked-prefill",
+      "--disable-prefix-caching",
+      "--gpu-memory-utilization",
+      "0.85",
+      "--kv-cache-memory-bytes",
+      "4294967296",
+      "--scheduling-policy",
+      "fcfs",
+      "--long-prefill-token-threshold",
+      "0",
+      "--prefill-schedule-interval",
+      "1",
+      "--stream-interval",
+      "1",
+      "--scheduler-reserve-full-isl",
+      "--performance-mode",
+      "balanced",
+      "--optimization-level",
+      "2",
+      "--enable-per-request-metrics"
+    ],
+    "host": "127.0.0.1",
+    "max_model_len": 20480,
+    "max_num_seqs": 64,
+    "port": 8011,
+    "seed": 0
+  },
+  "server_session_dir": "runs/main/_sessions/sess_s303_b512.0",
+  "session_id": "sess_s303_b512",
+  "stage": "main",
+  "timing": {
+    "busy_poll": true,
+    "busy_poll_iterations": 198855197,
+    "drained_at": 419.8567875350054,
+    "last_scheduled_at": 419.10027,
+    "lead_s": 3.0,
+    "peak_client_in_flight": 3,
+    "request_timeout_s": 120,
+    "server_idle_confirmed_at": 421.8822237880013,
+    "server_idle_wait_s": 2.0249790309972013,
+    "t0_mono": 36186.667569483,
+    "t0_wall": 1795788384.9880743
+  },
+  "trace_file_sha256": "419d9941116f13f794043e9375514c1fc5838f8fbbf2c67c094f3144da337a3b",
+  "trace_meta": {
+    "arm": "A_distributed",
+    "input_tokens_total": 1293515,
+    "load": "low",
+    "long_slot_positions": [
+      3,
+      7,
+      11,
+      15,
+      19,
+      23,
+      27,
+      31,
+      35,
+      39,
+      44,
+      48,
+      52,
+      56,
+      60,
+      64,
+      68,
+      72,
+      76,
+      80,
+      84,
+      89
+    ],
+    "n_bg": 90,
+    "n_bg_long": 22,
+    "n_bg_short": 68,
+    "n_probe": 140,
+    "n_requests": 230,
+    "params": {
+      "baseline_s": 60,
+      "bg_period_s": 2.65,
+      "exposure_s": 240,
+      "jitter": 0.5,
+      "long_fraction": 0.25,
+      "probe_period_s": 3.0,
+      "recovery_s": 120
+    },
+    "rows_sha256": "d354d72c2a416a035aca3cff2f9aad5b696fba08476d8ec3048bf92530680046",
+    "seed": 303,
+    "t_end_of_schedule": 420,
+    "t_exposure_end": 300,
+    "t_exposure_start": 60,
+    "t_last_long_scheduled": 297.815621,
+    "terminal_dataset_id": "b8498b4a243fb9cbca1c96ac7dc9a183d8cc52c475515bd6",
+    "terminal_occ_id": "bL021"
+  },
+  "warmup_ids": [
+    "0d54623736a9c423848fc0b278c2069aeb58de2882f7503e",
+    "1b881ee64e93f1e61f1df0334ac08bd45b493401f2354e0f",
+    "36e5ab0a4991476aeab80eb9b897f09f27717796bc6aa908",
+    "4d11069ad20503043d9ea9325e22a7453cd0ae5e13010e41",
+    "52d590122036aad981cb7bfde8070e43dac3402b18ebe504"
+  ]
+}

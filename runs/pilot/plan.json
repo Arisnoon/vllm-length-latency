@@ -1,0 +1,42 @@
+{
+  "config_hash": "80e062a5145ffe4f22b9d8967b664353f00c94b4f7da60e901f23b262840a23b",
+  "plan": [
+    {
+      "exec_index": 0,
+      "session_id": "sess_s9001_b512",
+      "seed": 9001,
+      "budget": 512,
+      "load": "high",
+      "arm": "A_distributed",
+      "arm_position_in_block": 0,
+      "run_id": "s9001_b512_high_A_distributed"
+    },
+    {
+      "exec_index": 10,
+      "session_id": "sess_s9001_b2048",
+      "seed": 9001,
+      "budget": 2048,
+      "load": "high",
+      "arm": "A_distributed",
+      "arm_position_in_block": 1,
+      "run_id": "s9001_b2048_high_A_distributed"
+    }
+  ],
+  "arm_position_balance": {
+    "A_distributed": [
+      1,
+      1,
+      0
+    ],
+    "B_clustered": [
+      0,
+      0,
+      0
+    ],
+    "C_shuffled": [
+      0,
+      0,
+      0
+    ]
+  }
+}

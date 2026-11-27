@@ -1,0 +1,9 @@
+{"completion_tokens": 4, "dataset_id": "0d54623736a9c423848fc0b278c2069aeb58de2882f7503e", "elapsed_s": 0.4954090620012721, "finish_reason": "stop", "prompt_tokens": 3984}
+{"completion_tokens": 5, "dataset_id": "1b881ee64e93f1e61f1df0334ac08bd45b493401f2354e0f", "elapsed_s": 0.21031355100058136, "finish_reason": "stop", "prompt_tokens": 3264}
+{"completion_tokens": 2, "dataset_id": "36e5ab0a4991476aeab80eb9b897f09f27717796bc6aa908", "elapsed_s": 0.19281528999999864, "finish_reason": "stop", "prompt_tokens": 3299}
+{"completion_tokens": 4, "dataset_id": "4d11069ad20503043d9ea9325e22a7453cd0ae5e13010e41", "elapsed_s": 0.3737422689991945, "finish_reason": "stop", "prompt_tokens": 5920}
+{"completion_tokens": 3, "dataset_id": "52d590122036aad981cb7bfde8070e43dac3402b18ebe504", "elapsed_s": 0.3355903980009316, "finish_reason": "stop", "prompt_tokens": 5383}
+{"completion_tokens": 4, "dataset_id": "6a19ad6f564ebfc50447ee4315ab9a246aeb472906728777", "elapsed_s": 0.3690365840011509, "finish_reason": "stop", "prompt_tokens": 5834}
+{"completion_tokens": 4, "dataset_id": "064961ef65cb72f581caaa1101c49e14fc37e564d11df840", "elapsed_s": 1.3541039439987799, "finish_reason": "stop", "prompt_tokens": 16998}
+{"completion_tokens": 6, "dataset_id": "0e4fac2d1da09fad0958e11c5d6d7d8cbe4143e5a105e084", "elapsed_s": 1.3395622310017643, "finish_reason": "stop", "prompt_tokens": 16607}
+{"completion_tokens": 7, "dataset_id": "1a16dfb39ae6cf0874aefc9d22d1cc299f3003fc6d8b19e2", "elapsed_s": 1.4192463729996234, "finish_reason": "stop", "prompt_tokens": 17322}

@@ -1,0 +1,8 @@
+{
+  "source": "runs/pilot/_sessions/calib_b512.0/smoke_report.json",
+  "n_checked": 300,
+  "n_mismatch": 0,
+  "n_full_id_comparisons": 12,
+  "mismatches": [],
+  "usage_matches_manifest": true
+}
